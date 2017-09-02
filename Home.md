@@ -1,1 +1,1 @@
-Check this out 
+Check this out [[Course performance goals|WikiLink]]
