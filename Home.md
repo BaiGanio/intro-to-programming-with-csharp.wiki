@@ -1,3 +1,4 @@
+[[BG version|Начало]]
 **TO DO:**
 
 * Check [[Course performance goals, schedule and topics|Course performance goals, schedule and topics]].
