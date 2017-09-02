@@ -1,3 +1,5 @@
+### Course schedule and topics
+
 **Programming environment.**
 * Essential elements of the environment (editor, compiler, debugger). 
 
