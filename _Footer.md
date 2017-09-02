@@ -1,2 +1,2 @@
 # Total course hours
-* by Topic: 27
+* ### by Topics: 27
