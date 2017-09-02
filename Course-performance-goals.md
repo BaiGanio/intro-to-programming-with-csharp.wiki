@@ -28,3 +28,14 @@ _(3 hours)_
 _(6 hours)_
 
 ***
+
+Basic Parts of a Software program.
+* Programming concept & General structure of the program. 
+* Types of program parts:
+1. Methods (functions) - definition and use. 
+2. Formal and factual parameters. 
+3. Local and global variables. 
+
+_(3 hours)_
+
+***
