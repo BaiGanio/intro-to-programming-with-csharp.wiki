@@ -2,11 +2,14 @@
 * Essential elements of the environment (editor, compiler, debugger). 
 
 _(1 hour)_
+
 ***
+
 **Standard data types and operations over them.**
 * Basic elements of the language (basic characters, identifiers, business words, dimensions, expressions). General structure of the program. Standard scalar types (integer, approximate (floating point), character, logical). We obviously list a type. Methods of input and output. Operations and expressions, priority of operations.
 
 _(2 hours)_
+
 ***
 
 **Counting systems.**
@@ -50,5 +53,18 @@ _(6 hours)_
 * Basic methods of the String class. 
 * Word processing. Array of strings. 
 
+__(3 hours)__
+
+
+***
+
+
+**Linear algorithms.**
+* Classes and Objects. 
+* Basic methods of classes of standard libraries. 
+* Assigning, transcribing and converting data. 
+* Compatibility .. 
+
 _(3 hours)_
 
+***
