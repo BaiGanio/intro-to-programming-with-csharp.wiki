@@ -1,6 +1,6 @@
 **TO DO:**
 
-* Check [[Course performance goals|Course performance goals]] requirements.
+* Check [[Course performance goals, schedule and topics|Course performance goals, schedule and topics]] requirements.
 * Проверете [[Цели на курса, график и теми|Цели на курса, график и теми]].
 
 
