@@ -1,7 +1,7 @@
 **TO DO:**
 
 * Check [[Course performance goals|Course performance goals]] requirements.
-* Check [[Course performance goals(bg)|Course performance goals(bg)]] requirements.
+* Check [[Course performance goals (bg)|Course performance goals (bg)]] requirements.
 
 
 ***
