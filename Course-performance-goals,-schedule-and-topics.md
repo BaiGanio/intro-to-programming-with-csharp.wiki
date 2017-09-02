@@ -58,7 +58,6 @@ __(3 hours)__
 
 ***
 
-
 **Linear algorithms.**
 * Classes and Objects. 
 * Basic methods of classes of standard libraries. 
