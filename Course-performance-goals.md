@@ -1,12 +1,9 @@
 **Programming environment.**
 * Essential elements of the environment (editor, compiler, debugger). 
-
 _(1 hour)_
-
 ***
-
 **Standard data types and operations over them.**
-* Basic elements of the language (basic characters, identifiers, business words, dimensions, expressions). General structure of the program. Standard scalar types (integer, approximate (floating point), character, logical). We obviously list a type. Methods of input and output. Operations and expressions, priority of operations. 
+* Basic elements of the language (basic characters, identifiers, business words, dimensions, expressions). General structure of the program. Standard scalar types (integer, approximate (floating point), character, logical). We obviously list a type. Methods of input and output. Operations and expressions, priority of operations.
 
 _(2 hours)_
 
@@ -29,7 +26,7 @@ _(6 hours)_
 
 ***
 
-Basic Parts of a Software program.
+**Basic Parts of a Software program.**
 * Programming concept & General structure of the program. 
 * Types of program parts:
 1. Methods (functions) - definition and use. 
@@ -39,3 +36,19 @@ Basic Parts of a Software program.
 _(3 hours)_
 
 ***
+
+**Arrays.**
+* Declaring, creating, and initializing arrays. Base algorithms for array processing. 
+
+_(6 hours)_
+
+
+***
+
+**Strings.**
+* Declaring, creating, and initializing text dimensions. 
+* Basic methods of the String class. 
+* Word processing. Array of strings. 
+
+_(3 hours)_
+
