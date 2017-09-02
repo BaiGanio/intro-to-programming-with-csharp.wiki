@@ -1,3 +1,3 @@
-### _**TO DO:**_
+**TO DO:**
 
-Check this out [[Link Text|Course performance goals]]
+Check [[Course performance goals|Course performance goals]] requirements.
