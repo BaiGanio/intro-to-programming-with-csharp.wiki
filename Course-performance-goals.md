@@ -1,3 +1,3 @@
-Среда за програмиране.
-* 	Основни елементи на средата (редактор, компилатор, дебъгер). (1 час) ;
+Programming environment.
+* Essential elements of the environment (editor, compiler, debugger). (1 hour) 
 
