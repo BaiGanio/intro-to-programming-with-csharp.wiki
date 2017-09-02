@@ -1,1 +1,1 @@
-Welcome to the PU-Intro-with-CSharp wiki!
+Check this out [Course](Course performance goals)
