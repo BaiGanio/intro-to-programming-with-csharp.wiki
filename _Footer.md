@@ -1,1 +1,0 @@
-# Total hours for the course: 30
