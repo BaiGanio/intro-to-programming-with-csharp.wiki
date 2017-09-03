@@ -1,4 +1,4 @@
-# Week 1
+### Week 1
 
 **Programming environment.**
 * Essential elements of the environment (editor, compiler, debugger). 
@@ -12,7 +12,7 @@ _(2 hours)_
 
 ***
 
-## Week 2
+### Week 2
 
 **Counting systems.**
 * Converting from one BS to another in whole and real numbers. 
@@ -30,6 +30,8 @@ _(6 hours)_
 
 ***
 
+### Week 3
+
 **Basic Parts of a Software program.**
 * Programming concept & General structure of the program. 
 * Types of program parts:
@@ -38,8 +40,6 @@ _(6 hours)_
  - Local and global variables. 
 
 _(3 hours)_
-
-***
 
 **Arrays.**
 * Declaring, creating, and initializing arrays. Base algorithms for array processing. 
