@@ -70,5 +70,12 @@ _(3 hours)_
 
 ### Week 5
 
-**Advanced Topics.**
+**Advanced Topics. Linear algorithms.**
+* Classes and Objects. 
+* Basic methods of classes of standard libraries. 
+* Assigning, transcribing and converting data. 
+* Compatibility .. 
 
+_(3 hours)_
+
+***
