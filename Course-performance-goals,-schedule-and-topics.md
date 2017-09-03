@@ -49,15 +49,14 @@ _(6 hours)_
 
 ***
 
+### Week 4 
+
 **Strings.**
 * Declaring, creating, and initializing text dimensions. 
 * Basic methods of the String class. 
 * Word processing. Array of strings. 
 
 __(3 hours)__
-
-
-***
 
 **Linear algorithms.**
 * Classes and Objects. 
