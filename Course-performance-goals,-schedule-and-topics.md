@@ -56,7 +56,7 @@ _(6 hours)_
 * Basic methods of the String class. 
 * Word processing. Array of strings. 
 
-__(3 hours)__
+_(3 hours)_
 
 **Linear algorithms.**
 * Classes and Objects. 
@@ -67,3 +67,8 @@ __(3 hours)__
 _(3 hours)_
 
 ***
+
+### Week 5
+
+**Advanced Topics.**
+
