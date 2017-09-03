@@ -58,14 +58,6 @@ _(6 hours)_
 
 _(3 hours)_
 
-**Linear algorithms.**
-* Classes and Objects. 
-* Basic methods of classes of standard libraries. 
-* Assigning, transcribing and converting data. 
-* Compatibility .. 
-
-_(3 hours)_
-
 ***
 
 ### Week 5
