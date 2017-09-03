@@ -12,12 +12,13 @@ _(2 hours)_
 
 ***
 
+## Week 2
+
 **Counting systems.**
 * Converting from one BS to another in whole and real numbers. 
 
 _(3 hours)_
 
-***
 
 **Iterations. For-Loops.**
 * Iteration by condition.
