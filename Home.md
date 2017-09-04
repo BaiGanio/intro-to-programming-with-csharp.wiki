@@ -12,4 +12,10 @@ Switch to [[BG version|Начало]]
 
 * [[Course performance goals, schedule and topics|Course performance goals, schedule and topics]].
 * Download & install   [Visual Studio 2017 Community](https://www.visualstudio.com/downloads/)
-* [YouTube course playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH) 
+* [YouTube course playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)
+
+***
+
+**Our team**
+
+* [[Deivid Mladenov|Deivid Mladenov]] 
