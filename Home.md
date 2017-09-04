@@ -16,6 +16,6 @@ Switch to [[BG version|Начало]]
 
 ***
 
-**Our team**
+**Our team:**
 
 * [[Deivid Mladenov|Deivid Mladenov]] 
