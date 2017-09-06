@@ -11,7 +11,7 @@ Switch to [[BG version|Начало]]
 
 **MUST HAVE:**
 
-* Account in GitHub 
+* Account in [[GitHub|https://github.com/]] 
 
 ***
 
