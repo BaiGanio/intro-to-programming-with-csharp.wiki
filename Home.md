@@ -5,7 +5,7 @@ Switch to [[BG version|Начало]]
 **TO DO:**
 
 * Homeworks coming soon !!!
-
+* Homework exc. !!!
 
 ***
 
