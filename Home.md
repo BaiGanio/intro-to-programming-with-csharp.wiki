@@ -18,8 +18,8 @@ Switch to [[BG version|Начало]]
 **Resources:**
 
 * [[Course performance goals, schedule and topics|Course performance goals, schedule and topics]].
-* Download & install   [Visual Studio 2017 Community](https://www.visualstudio.com/downloads/)
 * [YouTube course playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)
+* Download & install   [Visual Studio 2017 Community](https://www.visualstudio.com/downloads/)
 * Download & install   [[Git|https://git-scm.com/downloads]]
 
 ***
