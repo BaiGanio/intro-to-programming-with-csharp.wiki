@@ -9,6 +9,12 @@ Switch to [[BG version|Начало]]
 
 ***
 
+**MUST HAVE:**
+
+* Account in GitHub 
+
+***
+
 **Resources:**
 
 * [[Course performance goals, schedule and topics|Course performance goals, schedule and topics]].
