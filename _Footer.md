@@ -1,4 +1,4 @@
-# Here must be something smart 
-* ### smart topic 1
-* ### smart topic 2
+# BG Team
+* ### Contacts: exceptionhelper@gmail.com
+* ### dsada
 * ### smart topic 3
