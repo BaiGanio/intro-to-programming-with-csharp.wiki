@@ -1,7 +1,7 @@
 ## **BG Team - How to catch with us guide**:
 * ### Email us anytime @: exceptionhelper@gmail.com. 
 - We'll try to respond @ 24 hours period.
-- Feel free to mail any of our team members if you catch yourself in need :)
+- Feel free to mail any of our team members.
 * ### Where to find us: 
 - 4027 Plovdiv, Boulevard Bulgaria 236 A
 - Plovdiv University "Paisii Hilendarski" 
