@@ -1,4 +1,4 @@
-## _**BG Team - How to catch with us guide**_:
+##**BG Team - How to catch with us guide**:
 * ### Email us anytime @: exceptionhelper@gmail.com. 
 - We'll try to respond @ 24 hours period.
 * ### Where to find us: 
