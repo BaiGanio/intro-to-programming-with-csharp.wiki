@@ -1,5 +1,7 @@
 Switch to [[BG version|Начало]]
 
+Assign for [[the course here!|https://docs.google.com/spreadsheets/d/1Z6SLGLQXwhMoGtCgBCRH_5gvijViFogXqnuzqw_ESL0/edit?usp=sharing]] 
+
 ***
 
 **TO DO:**
