@@ -10,4 +10,8 @@
 - [[03. Age After 10 Years|https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Task1/Homework/03.Age%20after%2010%20years.docx]]
 - [[04. The Unique Number|https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Task1/Homework/04.TheUniqueNumber.docx]]
 
+
+Краен срок за предване на домашните: 01-Октомври-2017 00:00 часа.
+
+!! Изпратени домашни след горепосочения срок не се преглеждат.
 ***
