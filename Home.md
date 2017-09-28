@@ -8,7 +8,7 @@ Switch to [[BG version|Начало]]
 
 **TO DO:**
 
-* [[Homework for the first week !!!|H1EN]]
+* [[Homework for the first week !!!|H1EN]] - Deadline: 01-10-2017 23:59.
 
 ***
 
