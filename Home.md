@@ -8,7 +8,7 @@ Switch to [[BG version|Начало]]
 
 **TO DO:**
 
-* [[Homework for the first week !!!|Task1-Homeworks]]
+* [[Homework for the first week !!!|H1EN]]
 
 ***
 
