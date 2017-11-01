@@ -1,7 +1,7 @@
 ## **(BG) Team - How to contact us**:
 * ### Email us anytime @: exceptionhelper@gmail.com. 
 - Feel free to mail any of our team members for help.
-- We'll try our best to respond @ 48 hours period.
+- We'll try our best to respond @ 24 hours period.
 * ### Where to find us: 
 - 4027 Plovdiv, Boulevard Bulgaria 236 A
 - Plovdiv University "Paisii Hilendarski" 
