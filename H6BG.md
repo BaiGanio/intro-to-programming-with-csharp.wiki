@@ -4,7 +4,7 @@
 ***
 * Може да изтеглите задачата от View Raw или Download бутона след като влезнете в някой от линковете долу. 
 ***
-- [[GetMAx|https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Week%206/Homework/01.GetMax.docx]]
+- [[GetMаx|https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Week%206/Homework/01.GetMax.docx]]
 - [[Geometry calculator|https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Week%206/Homework/02.GeometryCalculator.docx]]
 ***
 * Използвайте [YouTube плейлистата](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH) на курса за повече помощ и разяснения.
