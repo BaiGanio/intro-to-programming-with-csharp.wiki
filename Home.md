@@ -7,4 +7,4 @@ Welcome to PU-Intro-with-CSharp wiki!
 **Our team:**
 
 * [[Deivid Mladenov|Deivid Mladenov]] 
-* [[Bai Ganio|Deivid Mladenov]] 
+* [[Bai Ganio|https://github.com/BaiGanio]] 
