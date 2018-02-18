@@ -5,6 +5,6 @@
 * ### Where to find us: 
 - 4027 Plovdiv, Boulevard Bulgaria 236 A
 - Plovdiv University "Paisii Hilendarski" 
-- Faculty of Mathematic and Informatic (FMI)
+- Faculty of Mathematics and Computer Science (FMI)
 - Department Software Technologies
 - Check us on google maps [[here| https://www.google.bg/maps/place/%D0%9F%D0%BB%D0%BE%D0%B2%D0%B4%D0%B8%D0%B2%D1%81%D0%BA%D0%B8+%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%E2%80%9E%D0%9F%D0%B0%D0%B8%D1%81%D0%B8%D0%B9+%D0%A5%D0%B8%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%81%D0%BA%D0%B8%22+-+%D0%A4%D0%B0%D0%BA%D1%83%D0%BB%D1%82%D0%B5%D1%82+%D0%BF%D0%BE+%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0+%D0%B8+%D0%98%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0/@42.1579643,24.7125702,18z/data=!4m12!1m6!3m5!1s0x14acce207225c511:0xe172fabb3d4ca270!2z0J_Qu9C-0LLQtNC40LLRgdC60Lgg0KPQvdC40LLQtdGA0YHQuNGC0LXRgiDigJ7Qn9Cw0LjRgdC40Lkg0KXQuNC70LXQvdC00LDRgNGB0LrQuCIgLSDQpNCw0LrRg9C70YLQtdGCINC_0L4g0JzQsNGC0LXQvNCw0YLQuNC60LAg0Lgg0JjQvdGE0L7RgNC80LDRgtC40LrQsA!8m2!3d42.1578291!4d24.713686!3m4!1s0x14acce207225c511:0xe172fabb3d4ca270!8m2!3d42.1578291!4d24.713686?hl=bg&authuser=0]].
