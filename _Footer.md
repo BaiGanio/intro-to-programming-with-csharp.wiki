@@ -1,5 +1,5 @@
 ### **(BG) Team**
- - How to contact us:
+How to contact us:
 * ### Email us anytime @: exceptionhelper@gmail.com. 
 - Feel free to mail any of our team members for help.
 - We'll try our best to respond @ 24 hours period.
