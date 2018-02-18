@@ -4,7 +4,7 @@ Hello in the `wiki` of the `Introduction to Programming with C#` course, which i
 
 _[[bulgarian wiki|Начало]]_
 ***
-* Sorry, but stable `wiki`on english is not available in the moment.
+* Sorry, but stable `wiki`on _english_ is not available in the moment.
 * Use `bulgarian wiki` instead.
 ***
 
