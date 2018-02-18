@@ -2,7 +2,7 @@ Hello in the `wiki` of the `Introduction to C# Programming` course, which is par
 
    - `wiki` - a website or database developed jointly by a community of users, allowing each user to add and edit content.
 ***
-* Sorry, but stable Wiki on English is not available in the moment.
+* Sorry, but stable `wiki`on english is not available in the moment.
 * Use _[[bg wiki|Начало]]_ instead.
 ***
 
