@@ -12,7 +12,8 @@
           <li> nested list 2</li>
         </ul>
       <li>`2017`</li>
-  </ul>_
+  </ul>
+<details>_
 
 * _[[Спаси ми кожата|Спаси ми кожата]]_.
 * _"[[Въведение в програмирането със C#|http://www.introprogramming.info/intro-csharp-book/read-online/]]"_ - Светлин Наков.
