@@ -4,7 +4,7 @@
 * _[[Формиране на крайната оценка|Формиране на крайната оценка]]_ - _информацията все още не е актуална_.
 * _[YouTube плейлист на курса](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_. 
 * _Изпитни задачи_
-  - `2016`
+  - `[[2016|Ex2016]]`
   - `2017`
 * _[[Спаси ми кожата|Спаси ми кожата]]_.
 * _"[[Въведение в програмирането със C#|http://www.introprogramming.info/intro-csharp-book/read-online/]]"_ - Светлин Наков.
