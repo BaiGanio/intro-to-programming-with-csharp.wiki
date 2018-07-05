@@ -5,7 +5,7 @@
 * _[YouTube плейлист на курса](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_. 
 * _Изпитни задачи_
   - _[[2016|Ex2016]]_
-  - `2017`
+  - _[[2017|Ex2017]]_
 * _[[Спаси ми кожата|Спаси ми кожата]]_.
 * _"[[Въведение в програмирането със C#|http://www.introprogramming.info/intro-csharp-book/read-online/]]"_ - Светлин Наков.
 * Текущи оценки `СТД 1А` - кликни _[[тук!|https://drive.google.com/drive/folders/1R2w4dCYwXPuJvv7oDOiIZrlAsHfqjT2Q?usp=sharing]]_
