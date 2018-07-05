@@ -4,7 +4,8 @@
 * _[[Формиране на крайната оценка|Формиране на крайната оценка]]_ - _информацията все още не е актуална_.
 * _[YouTube плейлист на курса](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_. 
 <details>
-* _<summary>Изпитни задачи</summary>
+* _Изпитни задачи_
+<summary>Изпитни задачи</summary>
     <ul>
       <li>`2016`</li>
         <ul>
@@ -12,7 +13,7 @@
           <li> nested list 2</li>
         </ul>
       <li>`2017`</li>
-  </ul>_
+  </ul>
 <details>
 
 * _[[Спаси ми кожата|Спаси ми кожата]]_.
