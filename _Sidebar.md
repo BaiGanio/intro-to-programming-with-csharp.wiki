@@ -5,16 +5,8 @@
 * _[YouTube плейлист на курса](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_. 
 <details>
 * _Изпитни задачи_
-<summary>Изпитни задачи</summary>
-    <ul>
-      <li>`2016`</li>
-        <ul>
-          <li> nested list 1</li>
-          <li> nested list 2</li>
-        </ul>
-      <li>`2017`</li>
-  </ul>
-<details>
+  - `2016`
+  - `2017`
 
 * _[[Спаси ми кожата|Спаси ми кожата]]_.
 * _"[[Въведение в програмирането със C#|http://www.introprogramming.info/intro-csharp-book/read-online/]]"_ - Светлин Наков.
