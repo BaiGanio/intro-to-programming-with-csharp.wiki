@@ -3,8 +3,8 @@
 * _[[Цели на курса, график и теми|Цели на курса, график и теми]]_.
 * _[[Формиране на крайната оценка|Формиране на крайната оценка]]_ - _информацията все още не е актуална_.
 * _[YouTube плейлист на курса](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_. 
-* _<details>
-  <summary>Изпитни задачи</summary>
+<details>
+* _<summary>Изпитни задачи</summary>
     <ul>
       <li>`2016`</li>
         <ul>
@@ -12,8 +12,8 @@
           <li> nested list 2</li>
         </ul>
       <li>`2017`</li>
-  </ul>
-<details>_
+  </ul>_
+<details>
 
 * _[[Спаси ми кожата|Спаси ми кожата]]_.
 * _"[[Въведение в програмирането със C#|http://www.introprogramming.info/intro-csharp-book/read-online/]]"_ - Светлин Наков.
