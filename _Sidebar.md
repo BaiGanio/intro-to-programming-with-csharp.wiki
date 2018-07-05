@@ -12,7 +12,7 @@
 * Текущи оценки `СТД 3А` - кликни _[[тук!|https://drive.google.com/drive/folders/1bz50M7K3SXSP79rgTOj8pM3XLLOy6opy?usp=sharing]]_
 ***
 ### Трябва да имам:
-* _[Visual Studio Community 2017](https://visualstudio.microsoft.com/downloads/)_`(required)`  
+* _[Visual Studio Community 2017](https://visualstudio.microsoft.com/downloads/)_ (`required`)  
 * _[Visual Studio Code](https://visualstudio.microsoft.com/downloads/)_`(optional)`  
 * _[Git](https://git-scm.com/)_ for Windows `(required)`
 * _[GitHub](https://github.com/)_ account `(required)`
