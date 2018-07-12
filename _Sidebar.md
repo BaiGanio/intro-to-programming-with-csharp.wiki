@@ -4,7 +4,7 @@
 * _[Git](https://git-scm.com/)_ for Windows `required`
 * _[GitHub](https://github.com/)_ account `required`
 ***
-## _[[baiganio.azurewebsites.net|https://baiganio.azurewebsites.net/]]_
+>> _[[baiganio.azurewebsites.net|https://baiganio.azurewebsites.net/]]_
 ***
 ### Ресурси
 ***
