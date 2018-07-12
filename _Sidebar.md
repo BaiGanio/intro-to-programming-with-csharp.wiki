@@ -1,10 +1,11 @@
+### Сайт:
+* _[[baiganio.azurewebsites.net|https://baiganio.azurewebsites.net/]]_
+***
 ### Трябва да имам:
 * _[Visual Studio Community 2017](https://visualstudio.microsoft.com/downloads/)_ `required`  
 * _[Visual Studio Code](https://visualstudio.microsoft.com/downloads/)_ `optional`  
 * _[Git](https://git-scm.com/)_ for Windows `required`
 * _[GitHub](https://github.com/)_ account `required`
-***
-#### _[[baiganio.azurewebsites.net|https://baiganio.azurewebsites.net/]]_
 ***
 ### Ресурси
 ***
