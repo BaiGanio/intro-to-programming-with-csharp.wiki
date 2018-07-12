@@ -1,4 +1,4 @@
-### Официален сайт на курса:
+### Сайт на курса:
 * **_[[baiganio.azurewebsites.net|https://baiganio.azurewebsites.net/]]_**
 ***
 ### Трябва да имам:
