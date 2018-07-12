@@ -10,12 +10,12 @@
 ### Resources
 ***
 * _[[Цели на курса, график и теми|Цели на курса, график и теми]]_.
-* _[[Формиране на крайната оценка|Формиране на крайната оценка]]_ - _информацията все още не е актуална_.
-* _[YouTube плейлист на курса](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_. 
+* _[[How is calculated `final score`|Формиране на крайната оценка]]_ - _информацията все още не е актуална_.
+* _[YouTube playlist of the course](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_. 
 * _Past Exams_
   - _[[2016|Exam2016]]_
   - _[[2017|Exam2017]]_
-* _[[Save my skin!|Спаси ми кожата]]_.
+* _[[Save my skin!|Спаси ми кожата]]_
 * _"[[Intro to programming with C#|http://www.introprogramming.info/intro-csharp-book/read-online/]]"_ - Svetlin Nakov.
 ***
 ***
