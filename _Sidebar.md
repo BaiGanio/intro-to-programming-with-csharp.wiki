@@ -10,7 +10,7 @@
 ### Resources
 ***
 * _[[Цели на курса, график и теми|Цели на курса, график и теми]]_.
-* _[[How is calculated `final score`|Формиране на крайната оценка]]_ - _информацията все още не е актуална_.
+* `How is calculated final score!` -> _[[here|Формиране на крайната оценка]]_ - _information is not 100% actual_.
 * _[YouTube playlist of the course](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_. 
 * _Past Exams_
   - _[[2016|Exam2016]]_
