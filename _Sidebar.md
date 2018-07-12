@@ -9,7 +9,7 @@
 ***
 ### Resources
 ***
-* _[[Course, performance & goals!|Цели на курса, график и теми]]_.
+* _[[Course, performance & goals!|Цели на курса, график и теми]]_
 * `Final score`
   - _[[How is calculated?|Формиране на крайната оценка]]_ 
 * _[YouTube playlist of the course](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_. 
