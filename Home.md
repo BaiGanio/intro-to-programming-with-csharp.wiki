@@ -12,18 +12,18 @@ _[[Bulgarian Wiki|Начало]]_
 * Video on `How to create solution in Visual Studio 2017 Community` - _[here](https://www.youtube.com/watch?v=OwxzT8V1vhA&index=1&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_!
 * Video on `How to prepare homework for +5 points` - _[here](https://www.youtube.com/watch?v=8apueEHhUJ0&index=2&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_!
 * Video on `How to create repository in GitHub` - _[here](https://www.youtube.com/watch?v=89ZB53bm9JQ&index=9&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_!
-* _[[Homework!!!|H1BG]]_ - deadline: `01-October-17 23:59 часа`. Inactive!!!
+* _[[Homework!!!|H1BG]]_ - deadline: `01-October-17 23:59`. Inactive!!!
 ***
-**Втора седмица**
-* [[Пример за типове данни.|https://github.com/BaiGanio/Book-Intro-To-Programming/blob/master/Chapter%2002.%20Primitive%20Data%20Types%20%26%20Variables/Few%20Demos/DeclareVariables/Choose-Type-For-Each-Variable.cs]]
-* Задачи за работа в клас - _[[тук!|https://github.com/BaiGanio/PU-Intro-with-CSharp/tree/bgteam/Week%202/In%20Class%20Excersisses ]]_
-* _[[Домашна работа!!!|H2BG]]_ - kраен срок: `08-Октомври-17 23:59 часа`. Неактивен!!!
+**Second Week**
+* [[Example on variable types.|https://github.com/BaiGanio/Book-Intro-To-Programming/blob/master/Chapter%2002.%20Primitive%20Data%20Types%20%26%20Variables/Few%20Demos/DeclareVariables/Choose-Type-For-Each-Variable.cs]]
+* Classwork tasks - _[[here!|https://github.com/BaiGanio/PU-Intro-with-CSharp/tree/bgteam/Week%202/In%20Class%20Excersisses ]]_
+* _[[Homework!!!|H2BG]]_ - deadline: `08-October-17 23:59`. Inactive!!!
 ***
-**Трета седмица**
-* My .exe program worldwide -> [[тук!|https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Week%203/In%20class/PlayWavFormatMusic.exe]]
-* Задачи за работа в клас кликни [[тук!|https://github.com/BaiGanio/PU-Intro-with-CSharp/wiki/IC3BG ]]
-* [[Домашна работа!!!|H3BG]] - kраен срок: 15-Октомври-17 23:59 часа. Неактивен!!!
-* [[Спаси ми кожата|Спаси ми кожата]] - две задачи по избор от [61, 107, 115] заменят една задача от домашното за съответната седмица.
+**Third Week**
+* My .exe program worldwide -> [[here!|https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Week%203/In%20class/PlayWavFormatMusic.exe]]
+* Classwork tasks click [[тук!|https://github.com/BaiGanio/PU-Intro-with-CSharp/wiki/IC3BG ]]
+* [[Homework!!!|H3BG]] - deadline: 15-October-17 23:59. Inactive!!!
+* [[Save My Skin|Спаси ми кожата]] - две задачи по избор от [61, 107, 115] заменят една задача от домашното за съответната седмица.
 ***
 **Четвърта седмица**
 * [[Домашна работа!!!|H4BG]] - kраен срок: 22-Октомври-17 23:59 часа. Неактивен!!!
