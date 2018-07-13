@@ -8,8 +8,8 @@ _[[Bulgarian Wiki|Начало]]_
 * Use `Bulgarian Wiki` instead.
 ***
 
-**Първа седмица**
-* Видео `Как да създадем solution в Visual Studio 2017 Community` - _[тук](https://www.youtube.com/watch?v=OwxzT8V1vhA&index=1&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_!
+**First Week**
+* Video on `How to create solution in Visual Studio 2017 Community` - _[here](https://www.youtube.com/watch?v=OwxzT8V1vhA&index=1&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_!
 * Видео `Как да подготвим домашно за +5 точки` - _[тук](https://www.youtube.com/watch?v=8apueEHhUJ0&index=2&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_!
 * Видео `Как да създадем repository в GitHub` - _[тук](https://www.youtube.com/watch?v=89ZB53bm9JQ&index=9&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_!
 * _[[Домашна работа!!!|H1BG]]_ - kраен срок: `01-Октомври-17 23:59 часа`. Неактивен!!!
