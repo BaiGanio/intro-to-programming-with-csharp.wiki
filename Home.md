@@ -23,7 +23,7 @@ _[[Bulgarian Wiki|Начало]]_
 * [[Homework!!!|H3BG]] - deadline: 15-October-17 23:59. Inactive!!!
 * [[Save My Skin|Спаси ми кожата]] - two tasks of your choice from [61, 107, 115] replace one task from the homework for the relevant week.
 ***
-**Fourth week**
+**Fourth Week**
 * [[Homework!!!|H4BG]] - deadline: 22-October-17 23:59. Inactive!!!
 * [[Save My Skin|Спаси ми кожата]] - tasks [87, 90] replace on task from the homework for the relevant week.
 * Video on how to work with arrays and loops - _[here](https://www.youtube.com/watch?v=-_aDTV2iHec&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH&index=6)_!
