@@ -10,9 +10,9 @@ _[[Bulgarian Wiki|Начало]]_
 
 **First Week**
 * Video on `How to create solution in Visual Studio 2017 Community` - _[here](https://www.youtube.com/watch?v=OwxzT8V1vhA&index=1&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_!
-* Видео `Как да подготвим домашно за +5 точки` - _[тук](https://www.youtube.com/watch?v=8apueEHhUJ0&index=2&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_!
-* Видео `Как да създадем repository в GitHub` - _[тук](https://www.youtube.com/watch?v=89ZB53bm9JQ&index=9&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_!
-* _[[Домашна работа!!!|H1BG]]_ - kраен срок: `01-Октомври-17 23:59 часа`. Неактивен!!!
+* Video on `How to prepare homework for +5 points` - _[here](https://www.youtube.com/watch?v=8apueEHhUJ0&index=2&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_!
+* Video on `How to create repository in GitHub` - _[here](https://www.youtube.com/watch?v=89ZB53bm9JQ&index=9&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_!
+* _[[Homework!!!|H1BG]]_ - deadline: `01-October-17 23:59 часа`. Inactive!!!
 ***
 **Втора седмица**
 * [[Пример за типове данни.|https://github.com/BaiGanio/Book-Intro-To-Programming/blob/master/Chapter%2002.%20Primitive%20Data%20Types%20%26%20Variables/Few%20Demos/DeclareVariables/Choose-Type-For-Each-Variable.cs]]
