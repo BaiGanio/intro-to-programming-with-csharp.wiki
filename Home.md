@@ -3,9 +3,7 @@ Hello in the `Wiki` of the `Introduction to Programming with C#` course, which i
    - `wiki` - a website or database developed jointly by a community of users, allowing each user to add and edit content.
 
 _[[Bulgarian Wiki|Начало]]_
-***
-* Sorry, but stable `English Wiki` is not available in the moment.
-* Use `Bulgarian Wiki` instead.
+
 ***
 
 **First Week**
