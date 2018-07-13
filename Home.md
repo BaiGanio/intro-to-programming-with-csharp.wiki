@@ -21,14 +21,14 @@ _[[Bulgarian Wiki|Начало]]_
 ***
 **Third Week**
 * My .exe program worldwide -> [[here!|https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Week%203/In%20class/PlayWavFormatMusic.exe]]
-* Classwork tasks click [[тук!|https://github.com/BaiGanio/PU-Intro-with-CSharp/wiki/IC3BG ]]
+* Classwork tasks click [[here!|https://github.com/BaiGanio/PU-Intro-with-CSharp/wiki/IC3BG ]]
 * [[Homework!!!|H3BG]] - deadline: 15-October-17 23:59. Inactive!!!
-* [[Save My Skin|Спаси ми кожата]] - две задачи по избор от [61, 107, 115] заменят една задача от домашното за съответната седмица.
+* [[Save My Skin|Спаси ми кожата]] - two tasks of your choice from [61, 107, 115] replace one task from the homework for the relevant week.
 ***
-**Четвърта седмица**
-* [[Домашна работа!!!|H4BG]] - kраен срок: 22-Октомври-17 23:59 часа. Неактивен!!!
-* [[Спаси ми кожата|Спаси ми кожата]] - задачи [87, 90] заменят една задача от домашното за съответната седмица.
-* Видео за работа с масиви и цикли - _[тук](https://www.youtube.com/watch?v=-_aDTV2iHec&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH&index=6)_!
+**Fourth week**
+* [[Homework!!!|H4BG]] - deadline: 22-October-17 23:59. Inactive!!!
+* [[Save My Skin|Спаси ми кожата]] - tasks [87, 90] replace on task from the homework for the relevant week.
+* Video on how to work with arrays and loops - _[here](https://www.youtube.com/watch?v=-_aDTV2iHec&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH&index=6)_!
 ***
 
 **Our team:**
