@@ -16,9 +16,11 @@
 * _Past Exams_
   - _[[2016|Exam2016]]_
   - _[[2017|Exam2017]]_
-* _[[Save my skin!|Спаси ми кожата]]_
 * _"[[Intro to programming with C#|http://www.introprogramming.info/intro-csharp-book/read-online/]]"_ - Svetlin Nakov.
 ***
+### Requirements
+* _[[Naming conventions!|Naming]]_
+* _[[Save my skin!|Спаси ми кожата]]_
 ***
 ***
 
