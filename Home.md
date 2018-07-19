@@ -7,7 +7,7 @@ _[[Bulgarian Wiki|Начало]]_
 ***
 
 **First Week**
-* Video on `How to create solution in Visual Studio 2017 Community` - _[here](https://www.youtube.com/watch?v=OwxzT8V1vhA&index=1&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_!
+* Video on `How to create solution in Visual Studio 2017 Community` - _[here](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Past%20Exams/STDExamWeek5/01.CircleArea.docx)_!
 * Video on `How to prepare homework for +5 points` - _[here](https://www.youtube.com/watch?v=8apueEHhUJ0&index=2&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_!
 * Video on `How to create repository in GitHub` - _[here](https://www.youtube.com/watch?v=89ZB53bm9JQ&index=9&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_!
 * `.pdf` on how to create `GitHub` account and repository - _[here](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Configure%20GitHub/Create%20a%20GitHub%20account%20and%20repo.pdf)_!
