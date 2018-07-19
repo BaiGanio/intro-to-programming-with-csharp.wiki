@@ -34,3 +34,6 @@ _[[Bulgarian Wiki|Начало]]_
 **Our team:**
 * [Deivid Mladenov](https://github.com/deivid7007)
 * [Lyuben Kikov](https://github.com/baiganio)
+* [Simeon Mechkov](https://github.com/monyou)
+* [Valentin Parvanov](https://github.com/nemss)
+* [Lusian Manolov](https://github.com/Sunkatta)
