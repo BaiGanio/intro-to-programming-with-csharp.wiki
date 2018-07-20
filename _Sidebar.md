@@ -14,7 +14,6 @@
   - _[[How is calculated?|Формиране на крайната оценка]]_ 
 * _[YouTube playlist of the course](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_. 
 * _Past Exams_
-  - _[[2016|Exam2016]]_
   - _[[2017|Exam2017]]_
 * _"[[Intro to programming with C#|http://www.introprogramming.info/intro-csharp-book/read-online/]]"_ - Svetlin Nakov.
 ***
