@@ -16,7 +16,7 @@ _[[Bulgarian Wiki|Начало]]_
 ***
 **Second Week**
 * [[Example on variable types.|https://github.com/BaiGanio/Book-Intro-To-Programming/blob/master/Chapter%2002.%20Primitive%20Data%20Types%20%26%20Variables/Few%20Demos/DeclareVariables/Choose-Type-For-Each-Variable.cs]]
-* Classwork tasks - _[[here!|https://github.com/BaiGanio/PU-Intro-with-CSharp/tree/bgteam/Week%202/In%20Class%20Excersisses ]]_
+* Classwork tasks - _[[here!|IC2BG]]_
 * _[[Homework!!!|H2BG]]_ - deadline: `08-October-17 23:59`. Inactive!!!
 ***
 **Third Week**
