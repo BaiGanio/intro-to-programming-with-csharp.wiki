@@ -15,6 +15,8 @@
 * _[YouTube playlist of the course](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_. 
 * _Past Exams_
   - _[[2017|Exam2017]]_
+* _Past Homeworks_
+  - _[[2017|Homeworks2017]]_
 * _"[[Intro to programming with C#|http://www.introprogramming.info/intro-csharp-book/read-online/]]"_ - Svetlin Nakov.
 ***
 ### Requirements
