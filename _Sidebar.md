@@ -10,8 +10,9 @@
 ### Resources
 ***
 * _[[Course, performance & goals!|Цели на курса, график и теми]]_
-* `Final score`
-  - How is calculated? _[[(bg)|Формиране на крайната оценка]]_ _[[(en)|Forming the final score]]_ 
+* `Final score` - How is calculated? 
+  - _[[(bg)|Формиране на крайната оценка]]_ 
+  - _[[(en)|Forming the final score]]_ 
 * _[YouTube playlist of the course](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_. 
 * _Past Exams_
   - _[[2017|Exam2017]]_
