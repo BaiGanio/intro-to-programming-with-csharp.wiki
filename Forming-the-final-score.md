@@ -20,11 +20,11 @@ For example:
 2. `SW` - standalone work (participation in class, handing in homeworks, presence in class, doing a presentation, etc.)
 
 For example:
-* 5 presences in class * 6 points = 30 points (max 40 = 8 * 5)
-* 4 handed in homeworks * 4 points = 16 points (max 32 = 8 * 4)
-* 2 done presentations on topic of choice * 15 points = 30 points (max 30 = 2 * 15)
-* total = 51
-* SW = 61 * 0.2 = 1.32
+* 5 presences in class * 5 points = 25 points (max 40 = 8 * 5)
+* 4 handed in homeworks * 5 points = 20 points (max 40 = 8 * 5)
+* 1 done presentation on topic of choice * 20 points = 20 points (max 20 = 1 * 20)
+* total = 65
+* SW = (65 / 20) * 0.2 = 0.65
 ***
 
 * `RE` - result from the exam (the final one at the end of the trimester)
