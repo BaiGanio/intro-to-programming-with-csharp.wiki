@@ -22,7 +22,7 @@
 * _"[[Intro to programming with C#|http://www.introprogramming.info/intro-csharp-book/read-online/]]"_ - Svetlin Nakov.
 ***
 ### Requirements
-* _[[Course naming conventions!|Naming]]_
+* _[[Course naming conventions!|Course naming conventions]]_
 * _[[Save my skin!|Спаси ми кожата]]_
 ***
 ***
