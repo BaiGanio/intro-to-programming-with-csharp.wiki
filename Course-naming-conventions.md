@@ -29,7 +29,7 @@ For Example:
 
 ### Console applications naming convention.
 
-**The console applications representing each task should be named as follows: `STD-YourName-FacNumber-H1-task1`, where:**
+**The console applications representing each task should be named as follows: `STD-YourName-FacNumber-H1-Task1`, where:**
 
 * `YourName` is your name.
 * `FacNumber` is your faculty number.
@@ -37,6 +37,6 @@ For Example:
 * `task1` is the number of the task from the homework for that week.
 
 For example:
-* STD-LusianManolov-1701681009-H2-task3 (task №3 from homework №2)
+* STD-LusianManolov-1701681009-H2-Task3 (task №3 from homework №2)
 
 ***
