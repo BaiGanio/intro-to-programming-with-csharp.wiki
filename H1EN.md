@@ -19,7 +19,7 @@ Each task should have its own console app (.Net Core). The names of the apps **M
 
 - HiProgram
 - AgeAfter10Years
-- UniqueNumber
+- MyUniqueNumber
 
 ***
 * Use the [YouTube playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH) of the course for more information and help.
