@@ -16,7 +16,7 @@
 
 - HiProgram
 - AgeAfter10Years
-- UniqueNumber
+- MyUniqueNumber
 
 ***
 * Използвайте [YouTube плейлистата](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH) на курса за повече помощ и разяснения.
