@@ -13,11 +13,12 @@
 ### Notes:
 
 ***
-- Each task should have its own console app (.Net Core). The names of the apps **MUST BE** as follows:
+Each task should have its own console app (.Net Core). The names of the apps **MUST BE** as follows:
 
-***
 - HiProgram
 - AgeAfter10Years
 - UniqueNumber
 
 ***
+* Use the [YouTube playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH) of the course for more information and help.
+* Use the email below to contact us.
