@@ -37,6 +37,11 @@ For Example:
 * `task1` is the number of the task from the homework for that week.
 
 For example:
-* STD-LusianManolov-1701681009-H2-Task3 (task №3 from homework №2)
+* STD-LusianManolov-1701681009-H3-Task2 (task №2 from homework №3)
 
+***
+### IMPORTANT:
+***
+
+The `Console applications naming convention` **DOES NOT APPLY** to homework tasks from Week 1. For more information on how to name the tasks from Week 1, visit the Week 1 Homework page [[here|H1EN]]!
 ***
