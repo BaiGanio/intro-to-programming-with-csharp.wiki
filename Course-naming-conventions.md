@@ -2,14 +2,6 @@
 
 ***
 
-### Video walkthrough (also how to set up a webhook) - part 1 _[here](https://www.youtube.com/watch?v=OkdY2fzV9A0&t=1s)_ and part 2 _[here](https://www.youtube.com/watch?v=sckJqRN88cg)_!
-
-***
-
-### Server URL: https://bgapi.azurewebsites.net/api/GitHub/Payload
-
-***
-
 ### Repository naming convention.
 
 **The repository in GitHub for homework should be named as follows: `PU-IntroCSharp-2018-FacNumber`, where:**
