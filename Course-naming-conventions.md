@@ -21,5 +21,5 @@ For Example:
 
 ### Console applications naming convention.
 
-**Naming conventions for the console applications representing each task will be included in the homework pages for each week. Don't forget to check them out!!!
+Naming conventions for the console applications representing each task will be included in the homework pages for each week. Don't forget to check them out!!!
 ***
