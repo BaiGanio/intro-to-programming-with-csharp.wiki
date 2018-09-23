@@ -8,7 +8,7 @@ _[[Bulgarian Wiki|Начало]]_
 
 **First Week**
 * Video on `How to create solution in Visual Studio 2017 Community` - _[here](https://www.youtube.com/watch?v=OwxzT8V1vhA&index=1&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_!
-* Video on `How to prepare homework for +5 points` - _[here](https://www.youtube.com/watch?v=8apueEHhUJ0&index=2&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_!
+* Video on `How to extract information from Internet while programming` - _[here](https://www.youtube.com/watch?v=7uGMC7iJwtg)_!
 * Video on `How to create repository in GitHub` - _[here](https://www.youtube.com/watch?v=89ZB53bm9JQ&index=9&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_!
 * Video on `How to set up a webhook in a GitHub repository`
   - part 1 _[here](https://www.youtube.com/watch?v=OkdY2fzV9A0&t=1s)_ 
