@@ -14,7 +14,6 @@ _[[Bulgarian Wiki|Начало]]_
   - part 1 _[here](https://www.youtube.com/watch?v=OkdY2fzV9A0&t=1s)_ 
   - part 2 _[here](https://www.youtube.com/watch?v=sckJqRN88cg)_!
 * `.pdf` on how to create `GitHub` account and repository - _[here](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Configure%20GitHub/Create%20a%20GitHub%20account%20and%20repo.pdf)_!
-* `.pdf` on how to create `Visual Studio` account - _[here](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Create%20Visual%20Studio%20Account.pdf)_
 * _[[Homework!!!|H1EN]]_ - deadline: `01-October-17 23:59`. Inactive!!!
 ***
 **Second Week**
