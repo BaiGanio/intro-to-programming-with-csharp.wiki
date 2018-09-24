@@ -12,8 +12,7 @@
 ***
 * _[[Course, performance & goals!|]]_
   - _[[(bg) Цели на курса, график и теми|Цели на курса, график и теми]]_ 
-* `Final score` 
-  - [[How is calculated?|Forming the final score]] 
+* _[[`Final score`|Forming the final score]]_ 
     - _[[(bg) Формиране на крайната оценка|Формиране на крайната оценка]]_ 
 * _[YouTube playlist of the course](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_. 
 * _Past Exams_
