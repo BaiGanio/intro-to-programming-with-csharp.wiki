@@ -8,7 +8,7 @@ _seeing innovations_
 * [Simeon Mechkov](https://github.com/monyou)
 * [Valentin Parvanov](https://github.com/nemss)
 * [Lusian Manolov](https://github.com/Sunkatta)
-
+***
 _How to get in touch_
   - _Email us anytime @: `exceptionhelper@gmail.com`._ 
     - _Feel free to mail any of our team members for help._
