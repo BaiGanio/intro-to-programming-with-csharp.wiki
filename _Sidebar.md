@@ -34,6 +34,7 @@
 * _Create branch and pull-request_
   - _[(bg)](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Configure%20GitHub/Create%20branch%20and%20pull-request.pdf)_
 * _[[Run C# programs from Windows Console!|Run-programs-from-Windows-Console]]_
+* _[Create .NET 4.5.1 C# console app!](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/HowToCreateCSharpConsoleApplication.pdf)_
 ***
 
 ***
