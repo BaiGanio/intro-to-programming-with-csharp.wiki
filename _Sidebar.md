@@ -34,7 +34,7 @@
 ### Craftsman Menu
 * _[Create GitHub account and repository](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Configure%20GitHub/Create%20a%20GitHub%20account%20and%20repo.pdf)_
   - _[[(bg)|]]_
-* _[[Run programs from Windows Console!|Run-programs-from-Windows-Console]]_
+* _[[Run C# programs from Windows Console!|Run-programs-from-Windows-Console]]_
   - _[[(bg)|]]_ 
 ***
 
