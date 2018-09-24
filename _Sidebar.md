@@ -24,7 +24,8 @@
 ### Requirements
 * _[[Course naming conventions!|Course naming conventions]]_
   - _[[(bg)|Правила за именуване]]_ 
-* _[[Save my skin!|Спаси ми кожата]]_
+* _[[Save my skin!|Save my skin]]_
+  - _[[(bg)|Спаси ми кожата]]_ 
 * _[[Course project 'how to'!|Course Project How To]]_
   - _[[(bg)|Курсов проект - изисквания]]_ 
 ***
