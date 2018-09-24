@@ -26,8 +26,8 @@
   - _[[(bg) Правила за именуване|Правила-за-именуване]]_ 
 * _[[Save my skin!|Save-my-skin]]_
   - _[[(bg) Спаси ми кожата|Спаси-ми-кожата]]_ 
-* _[[Course project 'how to'!|Course-Project-How-To]]_
-  - _[[(bg) Курсов проект изисквания|Курсов-проект-изисквания]]_
+* _[[Course project 'how to'!|]]_
+  - _[(bg) Курсов проект - шаблон](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Course%20project%20basic/How%20to%20create%20title%20page%20of%20Course%20project.pdf)_
 ***
 ### Craftsman Menu
 * _[Create GitHub account and repository](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Configure%20GitHub/Create%20a%20GitHub%20account%20and%20repo.pdf)_
