@@ -1,5 +1,5 @@
 ### Official website:
-### _[[baiganio.azurewebsites.net|https://baiganio.azurewebsites.net/]]_
+### _[[https://baiganio.azurewebsites.net|https://baiganio.azurewebsites.net/]]_
 ***
 ### Should have:
 * _[Visual Studio Community 2017](https://visualstudio.microsoft.com/downloads/)_ `required`  
