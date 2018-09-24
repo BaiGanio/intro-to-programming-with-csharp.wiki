@@ -31,6 +31,9 @@
 * _[[Course project 'how to'!|Course Project How To]]_
   - _[[(bg)|Курсов проект - изисквания]]_ 
 ***
+### Craftsman Menu
+* _[Create GitHub account and repository](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Configure%20GitHub/Create%20a%20GitHub%20account%20and%20repo.pdf)_
+  - _[[(bg)|]]_
 ***
 
 ***
