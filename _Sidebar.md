@@ -1,6 +1,7 @@
 ### Official website:
 ### _[[https://baiganio.azurewebsites.net|https://baiganio.azurewebsites.net/]]_
 ***
+**_v3_**
 ### Should have:
 * _[Visual Studio Community 2017](https://visualstudio.microsoft.com/downloads/)_ `required`  
   - _[(en) Sign in](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Create%20Visual%20Studio%20Account.pdf)_ 
