@@ -13,9 +13,8 @@
 * _[[Course, performance & goals!|]]_
   - _[[(bg)|Цели на курса, график и теми]]_ 
 * `Final score` 
-  - How is calculated? 
-    - _[[(bg)|Формиране на крайната оценка]]_ 
-    - _[[(en)|Forming the final score]]_ 
+  - [[How is calculated?|Forming the final score]] 
+    - _[[(bg) Формиране на крайната оценка|Формиране на крайната оценка]]_ 
 * _[YouTube playlist of the course](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_. 
 * _Past Exams_
   - _[[2017|Exam2017]]_
@@ -25,11 +24,11 @@
 ***
 ### Requirements
 * _[[Course naming conventions!|Course-naming-conventions]]_
-  - _[[(bg)|Правила-за-именуване]]_ 
+  - _[[(bg) Правила за именуване|Правила-за-именуване]]_ 
 * _[[Save my skin!|Save-my-skin]]_
-  - _[[(bg)|Спаси-ми-кожата]]_ 
+  - _[[(bg) Спаси ми кожата|Спаси-ми-кожата]]_ 
 * _[[Course project 'how to'!|Course-Project-How-To]]_
-  - _[[(bg)|Курсов-проект-изисквания]]_
+  - _[[(bg) Курсов проект изисквания|Курсов-проект-изисквания]]_
 ***
 ### Craftsman Menu
 * _[Create GitHub account and repository](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Configure%20GitHub/Create%20a%20GitHub%20account%20and%20repo.pdf)_
