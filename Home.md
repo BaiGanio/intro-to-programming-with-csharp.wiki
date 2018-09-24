@@ -32,10 +32,3 @@ _[[Bulgarian Wiki|Начало]]_
 * [[Save My Skin|Спаси ми кожата]] - tasks [87, 90] replace on task from the homework for the relevant week.
 * Video on how to work with arrays and loops - _[here](https://www.youtube.com/watch?v=-_aDTV2iHec&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH&index=6)_!
 ***
-
-**Our team:**
-* [Deivid Mladenov](https://github.com/deivid7007)
-* [Lyuben Kikov](https://github.com/baiganio)
-* [Simeon Mechkov](https://github.com/monyou)
-* [Valentin Parvanov](https://github.com/nemss)
-* [Lusian Manolov](https://github.com/Sunkatta)
