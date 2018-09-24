@@ -9,7 +9,8 @@
 ***
 ### Resources
 ***
-* _[[Course, performance & goals!|Цели на курса, график и теми]]_
+* _[[Course, performance & goals!|]]_
+  - _[[(bg)|Цели на курса, график и теми]]_ 
 * `Final score` 
   - How is calculated? 
     - _[[(bg)|Формиране на крайната оценка]]_ 
