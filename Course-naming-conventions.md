@@ -1,6 +1,15 @@
 [[Home|Home]]
 
 ***
+### Sending emails to teacher requirements:
+
+**When sending your email be aware that in subject area you should keep next convention**
+* `STD1A-LyubenKikov-0328009 Issues with homework task2 for week4`
+* which is your group, name, f№ and the informational note about the body of the email
+* keeping those conventions will help resolve your issues(if any) more quicker
+
+
+***
 
 ### Repository naming convention.
 
@@ -21,5 +30,7 @@ For Example:
 
 ### Console applications naming convention.
 
-Naming conventions for the console applications representing each task will be included in the homework pages for each week. Don't forget to check them out!!!
+**Naming conventions for the console applications representing each task will be included in the homework pages for each week.**
+
+**Don't forget to check them out!!!**
 ***
