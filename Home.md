@@ -14,7 +14,7 @@ _[[Bulgarian Wiki|Начало]]_
   - part 1 _[here](https://www.youtube.com/watch?v=OkdY2fzV9A0&t=1s)_ 
   - part 2 _[here](https://www.youtube.com/watch?v=sckJqRN88cg)_!
 * `.pdf` on how to create `GitHub` account and repository - _[here](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Configure%20GitHub/Create%20a%20GitHub%20account%20and%20repo.pdf)_!
-* _[[Homework!!!|H1EN]]_ - deadline: `01-October-17 23:59`. Inactive!!!
+* _[[Homework!!!|H1EN]]_ - deadline: `07-October-18 23:59`. `Active!`
 ***
 **Second Week**
 * [[Example on variable types.|https://github.com/BaiGanio/Book-Intro-To-Programming/blob/master/Chapter%2002.%20Primitive%20Data%20Types%20%26%20Variables/Few%20Demos/DeclareVariables/Choose-Type-For-Each-Variable.cs]]
