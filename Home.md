@@ -19,16 +19,17 @@ _[[Bulgarian Wiki|Начало]]_
 **Second Week**
 * [[Example on variable types.|https://github.com/BaiGanio/Book-Intro-To-Programming/blob/master/Chapter%2002.%20Primitive%20Data%20Types%20%26%20Variables/Few%20Demos/DeclareVariables/Choose-Type-For-Each-Variable.cs]]
 * Classwork tasks - _[[here!|IC2BG]]_
-* _[[Homework!!!|H2BG]]_ - deadline: `08-October-17 23:59`. Inactive!!!
+* _[[Homework!!!|H2BG]]_ - deadline: `14-October-18 23:59`. Inactive!!!
 ***
 **Third Week**
 * My .exe program worldwide -> [[here!|https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Week%203/In%20class/PlayWavFormatMusic.exe]]
 * Classwork tasks click [[here!|https://github.com/BaiGanio/PU-Intro-with-CSharp/wiki/IC3BG ]]
-* [[Homework!!!|H3BG]] - deadline: 15-October-17 23:59. Inactive!!!
+* [[Homework!!!|H3BG]] - deadline: 22-October-18 23:59. Inactive!!!
 * [[Save My Skin|Спаси ми кожата]] - two tasks of your choice from [61, 107, 115] replace one task from the homework for the relevant week.
 ***
 **Fourth Week**
-* [[Homework!!!|H4BG]] - deadline: 22-October-17 23:59. Inactive!!!
-* [[Save My Skin|Спаси ми кожата]] - tasks [87, 90] replace on task from the homework for the relevant week.
+* [[Homework!!!|H4BG]] - None!
 * Video on how to work with arrays and loops - _[here](https://www.youtube.com/watch?v=-_aDTV2iHec&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH&index=6)_!
 ***
+**Fifth Week**
+* Exam preparation!!!
