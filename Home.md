@@ -32,5 +32,5 @@ _[[Bulgarian Wiki|Начало]]_
 * Video on how to work with arrays and loops - _[here](https://www.youtube.com/watch?v=-_aDTV2iHec&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH&index=6)_!
 ***
 **Fifth Week**
-* Exam preparation!!!
+* [[Link for results|https://drive.google.com/drive/folders/1xMNtwLRinHB4H5NtVpFLPIPPmkCfy8Ga?usp=sharing]]
 ***
