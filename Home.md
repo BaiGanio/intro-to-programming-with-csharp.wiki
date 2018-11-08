@@ -32,5 +32,11 @@ _[[Bulgarian Wiki|Начало]]_
 * Video on how to work with arrays and loops - _[here](https://www.youtube.com/watch?v=-_aDTV2iHec&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH&index=6)_!
 ***
 **Fifth Week**
+* Exam preparation!!!
+* Exam №1
 * [[Link for results|https://drive.google.com/drive/folders/1xMNtwLRinHB4H5NtVpFLPIPPmkCfy8Ga?usp=sharing]]
+***
+**Sixth Week**
+* Homework!!! - deadline: 11-November-2018 23:59. Active!!!
+    -  Include in the solution the text file with all students. Write a program which calculates the student's first name, surname and last name and prints the names with a :) in the end if the sum of the names is > 15 000.
 ***
