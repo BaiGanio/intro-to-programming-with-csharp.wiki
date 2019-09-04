@@ -17,6 +17,9 @@ _[[English Wiki|Home]]_
   - част 1 _[тук](https://www.youtube.com/watch?v=OkdY2fzV9A0&t=1s)_ 
   - част 2 _[тук](https://www.youtube.com/watch?v=sckJqRN88cg)_!
 * _[[Домашна работа!!!|H1BG]]_ - kраен срок: `07-Октомври-18 23:59 часа`. Неактивен!!!
+
+_[[week 1 resources|IC2BG]]_
+
 ***
 **Втора седмица**
 * [[Пример за типове данни.|https://github.com/BaiGanio/Book-Intro-To-Programming/blob/master/Chapter%2002.%20Primitive%20Data%20Types%20%26%20Variables/Few%20Demos/DeclareVariables/Choose-Type-For-Each-Variable.cs]]
