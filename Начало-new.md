@@ -9,14 +9,23 @@ _[[English Wiki|Home]]_
 - Официална анотация на курса от ФАКУЛТЕТ ПО МАТЕМАТИКА И ИНФОРМАТИКА -> [тук!](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/UvodProgram-UchPro2013_RO.pdf)
 - Нашите цели за всяка седмица -> _[[тук!|Цели]]_
 ***
-**Първа седмица**
-* Видео `Как да създадем solution в Visual Studio 2017 Community` - _[тук](https://www.youtube.com/watch?v=OwxzT8V1vhA&index=1&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_!
-* Видео `Как да извличаме информация от Интернет докато програмираме` - _[тук](https://www.youtube.com/watch?v=7uGMC7iJwtg)_!
-* Видео `Как да създадем repository в GitHub` - _[тук](https://www.youtube.com/watch?v=89ZB53bm9JQ&index=9&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_!
-* Видео `Как да добавим webhook към repository в GitHub` 
-  - част 1 _[тук](https://www.youtube.com/watch?v=OkdY2fzV9A0&t=1s)_ 
-  - част 2 _[тук](https://www.youtube.com/watch?v=sckJqRN88cg)_!
-* _[[Домашна работа!!!|H1BG]]_ - kраен срок: `07-Октомври-18 23:59 часа`. Неактивен!!!
+### 1-ва седмица
+
+**Среда за програмиране.**
+* Основни елементи на средата (редактор, компилатор, дебъгер). 
+
+**Стандартни типове данни и операции над тях.**
+* Основни елементи на езика (основни знакове, идентификатори, служебни думи, величини, изрази). 
+* Обща структура на програмата. 
+* Стандартни скаларни типове (целочислен, приближен (с плаваща точка), знаков, логически). 
+* Явно изброим тип. 
+* Методи за въвеждане и извеждане на данни. 
+* Операции и изрази, приоритет на операциите. 
+* Операция присвояване.
+
+**Въведение в системите за version (source) control.**
+* Основни елементи и команди на GitHub и Powershell console
+***
 
 _[[week 1 resources|IC2BG]]_
 
