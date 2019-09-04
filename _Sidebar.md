@@ -42,6 +42,8 @@
 * [Simeon Mechkov](https://github.com/monyou)
 * [Valentin Parvanov](https://github.com/nemss)
 * [Lusian Manolov](https://github.com/Sunkatta)
+* [Tatyana Andreeva](https://github.com/tatyana144)
+* [Cvetina Cekina](https://github.com/cvetina97)
 ***
 ***
 **_v3_**
