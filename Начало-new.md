@@ -43,7 +43,7 @@ _[[English Wiki|Home new]]_
 * Milestones
 * Project boards
 
-Можете да намерите ресурси за втората седмица [тук!](https://github.com/BaiGanio/pu-intro-with-csharp/wiki/IC3BG)
+Можете да намерите ресурси за втората седмица [тук!](https://github.com/BaiGanio/pu-intro-with-csharp/wiki/IC2BG)
 
 ***
 ### 3-та седмица
@@ -57,7 +57,7 @@ _[[English Wiki|Home new]]_
 **Писане на смислена документация в GitHub.**
 * Понятие за ReadMe.md и wiki.
 
-Можете да намерите ресурси за втората седмица [тук!](https://github.com/BaiGanio/pu-intro-with-csharp/wiki/H2BG)
+Можете да намерите ресурси за втората седмица [тук!](https://github.com/BaiGanio/pu-intro-with-csharp/wiki/IC3BG)
 
 ***
 
