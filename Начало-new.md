@@ -43,7 +43,7 @@ _[[English Wiki|Home new]]_
 * Milestones
 * Project boards
 
-_[[Ресурси за втора седмица|IC2BG]]_
+Можете да намерите ресурси за втората седмица [тук!](https://github.com/BaiGanio/pu-intro-with-csharp/wiki/H2BG)
 
 ***
 ### 3-та седмица
