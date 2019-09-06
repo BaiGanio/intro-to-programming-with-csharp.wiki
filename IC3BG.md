@@ -82,7 +82,17 @@ do-while
 
 _Условие : Задачата е да намерим произведението на всички числа в интервала [n…m]:_
 
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/whileZadacha1.png)
+![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/doWhileZadacha1.png)
+
+В примерния код на променливата num присвояваме последователно на
+всяка итерация на цикъла стойностите n, n+1, …, m и в променливата product натрупваме
+произведението на тези стойности. Изискваме от потребителя да въведе n,
+което да е по-малко от m. В противен случай ще получим като резултат числото n.
+Ако стартираме програмата за n=2 и m=6, ще получим следния резултат:
+
+`n = 2 ,
+ m = 6 ,
+ product[n..m] = 720`
 
 
 
