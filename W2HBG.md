@@ -1,8 +1,18 @@
 Обратно към [[Начало|Начало new]]
 ***
-### Имате 4 задачи с повишаваща се трудност.
+### Задачи за домашна работа.
 ***
-* Може да видите условието на задачата, след като влезнете в някой от линковете долу.
+### _Първа задача: `Bonus Points`_
+
+* Напишете програма, която прилага бонус точки към дадени точки в интервала [1..9] чрез прилагане на следните правила:
+     -  Ако точките са между 1 и 3, програмата ги умножава по 10.
+     -  Ако точките са между 4 и 6, ги умножава по 100.
+     -  Ако точките са между 7 и 9, ги умножава по 1000.
+     -  Ако точките са 0 или повече от 9, се отпечатва съобщение за грешка.
+
+**Моят резултат:**
+
+![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/BonusPoints.png)
 ***
 - [[01. Find fourth digit in number|https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Week%202/Homework/01.4thDigit.pdf]]
 - [[02. Traveling to the Sun with the speed of the sound|https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Week%202/Homework/02.TravelingToSunWithSoundSpeed.pdf]]
