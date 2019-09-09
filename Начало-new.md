@@ -7,9 +7,9 @@ _[[English Wiki|Home new]]_
 ***
 [image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-with-CSharp/bgteam/Useful%20things/images/course-overview.png)
 
-- Официална анотация на курса от ФАКУЛТЕТ ПО МАТЕМАТИКА И ИНФОРМАТИКА -> [тук!](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/UvodProgram-UchPro2013_RO.pdf)
+**Официална анотация на курса от ФАКУЛТЕТ ПО МАТЕМАТИКА И ИНФОРМАТИКА -> [тук!](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/UvodProgram-UchPro2013_RO.pdf)**
 ***
-# ## Цели на курса, график и теми:
+**Цели на курса, график и теми:**
 ***
 
 
@@ -27,11 +27,11 @@ _[[English Wiki|Home new]]_
 * Операции и изрази, приоритет на операциите. 
 * Операция присвояване.
 
-**Въведение в системите за version (source) control.**
+_**Теми за напреднали: Въведение в системите за version (source) control.**_
 * Основни елементи и команди на GitHub и Powershell console
 ***
 
-### 2-ра седмица
+### [2-ра седмица](https://github.com/BaiGanio/pu-intro-with-csharp/wiki/W2ICBG)
 
 **Бройни системи.**
 * Преобразуване от една БС в друга на цели и реални числа.  
@@ -41,12 +41,10 @@ _[[English Wiki|Home new]]_
 * Условен оператор. 
 * Оператор за множествен избор. 
 
-**Елементи, улесняващи работата в GitHub.**
+_**Теми за напреднали: Елементи, улесняващи работата в GitHub.**_
 * Issues
 * Milestones
 * Project boards
-
- _Можете да намерите ресурси за втората седмица [[тук!|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/W2ICBG]]_
 ***
 ### 3-та седмица
 
