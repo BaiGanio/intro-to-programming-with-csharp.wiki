@@ -7,9 +7,9 @@
 ### Should have:
 * _[Visual Studio Community 2019](https://visualstudio.microsoft.com/downloads/)_ `required`  
   - _[(en) Sign in](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Create%20Visual%20Studio%20Account.pdf)_ 
-* _[Visual Studio Code](https://visualstudio.microsoft.com/downloads/)_ `optional`  
 * _[Git](https://git-scm.com/)_ for Windows `required`
 * _[GitHub](https://github.com/join?source=header-home)_ account `required`
+* _[Visual Studio Code](https://visualstudio.microsoft.com/downloads/)_ `optional`  
 ***
 ### Resources
 ***
