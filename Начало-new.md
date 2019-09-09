@@ -43,8 +43,7 @@ _[[English Wiki|Home new]]_
 * Milestones
 * Project boards
 
-Можете да намерите ресурси за втората седмица [[тук!|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/W2ICBG]]
-
+ _Можете да намерите ресурси за втората седмица [[тук!|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/W2ICBG]]_
 ***
 ### 3-та седмица
 
