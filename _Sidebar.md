@@ -26,7 +26,6 @@
   - _[[2017|Exam2017]]_
 * _Past Homeworks_
   - _[[2017|Homeworks2017]]_
-* _"[[Intro to programming with C#|http://www.introprogramming.info/intro-csharp-book/read-online/]]"_ - Svetlin Nakov.
 ***
 ### Craftsman Menu
 * _Sign in to Visual Studio_
@@ -46,6 +45,6 @@
 * [Tatyana Andreeva](https://github.com/tatyana144)
 * [Cvetina Cekina](https://github.com/cvetina97)
 ***
-***
-**_v3_**
+**_Else:_**
+* _"[[Intro to programming with C#|http://www.introprogramming.info/intro-csharp-book/read-online/]]"_ - Svetlin Nakov.
 ***
