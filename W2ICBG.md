@@ -24,20 +24,20 @@ _[[Домашна работа!|https://github.com/BaiGanio/pu-intro-with-csharp
 _Създайте програма, която сравнява две числа._
 
 ``` 
-           static void Main(string[] args)
-           {
-               int first = 3;
-               int second = 5;
-
-               if (first > second)
-               {
-                  Console.WriteLine("{0} is bigger than {1}", first, second);
-               }
-               else
-               {
-                  Console.WriteLine("{0} is bigger than {1}", second, first);
-               }
-           }
+static void Main(string[] args)
+{
+    int first = 3;
+    int second = 5;
+    
+    if (first > second)
+    {
+        Console.WriteLine("{0} is bigger than {1}", first, second);
+    }
+    else
+    {
+        Console.WriteLine("{0} is bigger than {1}", second, first);
+    }
+}
 ```
 ### Резултат: `5 is bigger than 3`
 
