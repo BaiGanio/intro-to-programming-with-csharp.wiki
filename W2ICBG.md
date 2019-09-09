@@ -1,4 +1,4 @@
-Обратно към [[Начало|Начало new]]
+Обратно към [[Начало|Начало-new#2-ра-седмица]]
 ***
 _[[Задачи за работа в клас!|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/W2ICExBG]]_
 
