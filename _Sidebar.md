@@ -1,4 +1,4 @@
-### Course official annotation_
+### _Course official annotation_
   - _[(bg)](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/UvodProgram-UchPro2013_RO.pdf)_
 ### _Final score_ 
   - _[[(bg) Формиране на крайната оценка|Формиране на крайната оценка]]_ 
