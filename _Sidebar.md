@@ -19,7 +19,6 @@
   - _[(bg) Курсов проект - шаблон](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Course%20project%20basic/How%20to%20create%20title%20page%20of%20Course%20project.pdf)_
 ***
 ### Resources
-***
 * _[YouTube playlist of the course](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_. 
 * _Past Exams_
   - _[[2017|Exam2017]]_
