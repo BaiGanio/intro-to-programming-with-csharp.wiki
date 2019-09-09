@@ -1,4 +1,4 @@
-### _Course official annotation_
+### _Official annotation_
   - _[(bg)](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/UvodProgram-UchPro2013_RO.pdf)_
 ### _Final score_ 
   - _[[(bg) Формиране на крайната оценка|Формиране на крайната оценка]]_ 
@@ -10,7 +10,7 @@
 * _[GitHub](https://github.com/join?source=header-home)_ account `required`
 * _[Visual Studio Code](https://visualstudio.microsoft.com/downloads/)_ `optional`  
 ***
-### Requirements
+### Requirements:
 * _Naming conventions_
   - _[[(bg) Правила за именуване|Правила-за-именуване]]_ 
   - _[[(en)|Course-naming-conventions]]_
@@ -20,14 +20,14 @@
 * _Course project 'how to'!_
   - _[(bg) Шаблон](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Course%20project%20basic/How%20to%20create%20title%20page%20of%20Course%20project.pdf)_
 ***
-### Resources
+### Resources:
 * _[YouTube playlist of the course](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_. 
 * _Past Exams_
   - _[[2017|Exam2017]]_
 * _Past Homeworks_
   - _[[2017|Homeworks2017]]_
 ***
-### Craftsman Menu
+### Craftsman Menu:
 * _Sign in to Visual Studio_
   - _[(en)](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Create%20Visual%20Studio%20Account.pdf)_ 
 * _[Create GitHub account and repository](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Configure%20GitHub/Create%20a%20GitHub%20account%20and%20repo.pdf)_
@@ -36,7 +36,7 @@
 * _[[Run C# programs from Windows Console|Run-programs-from-Windows-Console]]_
 * _[Create .NET 4.5.1 C# console app](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/HowToCreateCSharpConsoleApplication.pdf)_
 ***
-### Special thanks to:
+### Special thanks to our team collaborators:
 * [Deivid Mladenov](https://github.com/deivid7007)
 * [Simeon Mechkov](https://github.com/monyou)
 * [Valentin Parvanov](https://github.com/nemss)
