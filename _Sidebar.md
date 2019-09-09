@@ -14,9 +14,9 @@
 * _Naming conventions_
   - _[[(bg) Правила за именуване|Правила-за-именуване]]_ 
   - _[[(en)|Course-naming-conventions]]_
-*  _Save my skin_
+* _Save my skin_
   - _[[(bg) Спаси ми кожата|Спаси-ми-кожата]]_ 
-  - _[[(en)!|Save-my-skin]]_
+  - _[[(en)|Save-my-skin]]_
 * _Course project 'how to'!_
   - _[(bg) Курсов проект - шаблон](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Course%20project%20basic/How%20to%20create%20title%20page%20of%20Course%20project.pdf)_
 ***
