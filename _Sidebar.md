@@ -1,7 +1,8 @@
 ### Official annotations:
   - _[(bg)](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/UvodProgram-UchPro2013_RO.pdf)_
-* _[[Final score|Forming the final score]]_ 
+* _Final score_ 
     - _[[(bg) Формиране на крайната оценка|Формиране на крайната оценка]]_ 
+    - _[[(en) Forming the final score|Forming the final score]]_ 
 ***
 ### Should have:
 * _[Visual Studio Community 2019](https://visualstudio.microsoft.com/downloads/)_ `required`  
