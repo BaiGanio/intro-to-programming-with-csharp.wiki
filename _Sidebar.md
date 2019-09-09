@@ -36,14 +36,13 @@
 * _[[Run C# programs from Windows Console|Run-programs-from-Windows-Console]]_
 * _[Create .NET 4.5.1 C# console app](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/HowToCreateCSharpConsoleApplication.pdf)_
 ***
-**_Special thanks to our team collaborators:_**
+**_Special thanks to:_**
 * [Deivid Mladenov](https://github.com/deivid7007)
 * [Simeon Mechkov](https://github.com/monyou)
 * [Valentin Parvanov](https://github.com/nemss)
 * [Lusian Manolov](https://github.com/Sunkatta)
 * [Tatyana Andreeva](https://github.com/tatyana144)
 * [Cvetina Cekina](https://github.com/cvetina97)
-* [Lyuben Kikov](https://github.com/baiganio)
 ***
 **_Else:_**
 * _"[[Intro to programming with C#|http://www.introprogramming.info/intro-csharp-book/read-online/]]"_ - Svetlin Nakov.
