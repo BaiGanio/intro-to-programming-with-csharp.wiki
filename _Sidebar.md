@@ -28,13 +28,13 @@
   - _[[2017|Homeworks2017]]_
 ***
 ### Craftsman Menu:
-* _Sign in to Visual Studio (.pdf)_
+* _Sign in to Visual Studio_
   - _[(en)](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Create%20Visual%20Studio%20Account.pdf)_ 
 * _[Create GitHub account and repository](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Configure%20GitHub/Create%20a%20GitHub%20account%20and%20repo.pdf)_
-* _Create branch and pull-request (.pdf)_
+* _Create branch and pull-request_
   - _[(bg)](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Configure%20GitHub/Create%20branch%20and%20pull-request.pdf)_
 * _[[Run C# programs from Windows Console|Run-programs-from-Windows-Console]]_
-* _[Create .NET 4.5.1 C# console app](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/HowToCreateCSharpConsoleApplication.pdf) (.pdf)_
+* _[Create .NET 4.5.1 C# console app](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/HowToCreateCSharpConsoleApplication.pdf)_
 ***
 **_Special thanks to:_**
 * [Deivid Mladenov](https://github.com/deivid7007)
