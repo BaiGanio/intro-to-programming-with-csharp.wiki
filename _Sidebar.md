@@ -38,12 +38,12 @@
 ***
 ### Our team:
 * [Deivid Mladenov](https://github.com/deivid7007)
-* [Lyuben Kikov](https://github.com/baiganio)
 * [Simeon Mechkov](https://github.com/monyou)
 * [Valentin Parvanov](https://github.com/nemss)
 * [Lusian Manolov](https://github.com/Sunkatta)
 * [Tatyana Andreeva](https://github.com/tatyana144)
 * [Cvetina Cekina](https://github.com/cvetina97)
+* [Lyuben Kikov](https://github.com/baiganio)
 ***
 **_Else:_**
 * _"[[Intro to programming with C#|http://www.introprogramming.info/intro-csharp-book/read-online/]]"_ - Svetlin Nakov.
