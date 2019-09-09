@@ -5,10 +5,18 @@
     - _[[(en) Forming the final score|Forming the final score]]_ 
 ***
 ### Should have:
-* _[Visual Studio Community 2019](https://visualstudio.microsoft.com/downloads/)_ `required`  
+* _[Visual Studio](https://visualstudio.microsoft.com/downloads/)_ `required`  
 * _[Git](https://git-scm.com/)_ for Windows `required`
 * _[GitHub](https://github.com/join?source=header-home)_ account `required`
 * _[Visual Studio Code](https://visualstudio.microsoft.com/downloads/)_ `optional`  
+***
+### Requirements
+* _[[Course naming conventions!|Course-naming-conventions]]_
+  - _[[(bg) Правила за именуване|Правила-за-именуване]]_ 
+* _[[Save my skin!|Save-my-skin]]_
+  - _[[(bg) Спаси ми кожата|Спаси-ми-кожата]]_ 
+* _Course project 'how to'!_
+  - _[(bg) Курсов проект - шаблон](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Course%20project%20basic/How%20to%20create%20title%20page%20of%20Course%20project.pdf)_
 ***
 ### Resources
 ***
@@ -18,14 +26,6 @@
 * _Past Homeworks_
   - _[[2017|Homeworks2017]]_
 * _"[[Intro to programming with C#|http://www.introprogramming.info/intro-csharp-book/read-online/]]"_ - Svetlin Nakov.
-***
-### Requirements
-* _[[Course naming conventions!|Course-naming-conventions]]_
-  - _[[(bg) Правила за именуване|Правила-за-именуване]]_ 
-* _[[Save my skin!|Save-my-skin]]_
-  - _[[(bg) Спаси ми кожата|Спаси-ми-кожата]]_ 
-* _Course project 'how to'!_
-  - _[(bg) Курсов проект - шаблон](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Course%20project%20basic/How%20to%20create%20title%20page%20of%20Course%20project.pdf)_
 ***
 ### Craftsman Menu
 * _ Sign in to Visual Studio Community_
