@@ -1,6 +1,6 @@
-### _Official annotation_
+### _Official annotation:_
   - _[(bg)](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/UvodProgram-UchPro2013_RO.pdf)_
-### _Final score_ 
+### _Final score:_ 
   - _[[(bg) Формиране на крайната оценка|Формиране на крайната оценка]]_ 
   - _[[(en) Forming the final score|Forming the final score]]_ 
 ***
