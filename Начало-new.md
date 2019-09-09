@@ -9,7 +9,9 @@ _[[English Wiki|Home new]]_
 
 - Официална анотация на курса от ФАКУЛТЕТ ПО МАТЕМАТИКА И ИНФОРМАТИКА -> [тук!](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/UvodProgram-UchPro2013_RO.pdf)
 ***
-## Цели на курса:
+## Цели на курса, график и теми:
+***
+
 
 ### 1-ва седмица
 
