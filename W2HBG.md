@@ -10,7 +10,7 @@
      -  Ако точките са между 7 и 9, ги умножава по 1000.
      -  Ако точките са 0 или повече от 9, се отпечатва съобщение за грешка.
 
-**Моят резултат:**
+**Примерен резултат:**
 
 ![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/BonusPoints.png)
 ***
