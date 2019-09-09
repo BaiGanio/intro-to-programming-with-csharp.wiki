@@ -6,7 +6,6 @@
 ***
 ### Should have:
 * _[Visual Studio Community 2019](https://visualstudio.microsoft.com/downloads/)_ `required`  
-  - _[(en) Sign in](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Create%20Visual%20Studio%20Account.pdf)_ 
 * _[Git](https://git-scm.com/)_ for Windows `required`
 * _[GitHub](https://github.com/join?source=header-home)_ account `required`
 * _[Visual Studio Code](https://visualstudio.microsoft.com/downloads/)_ `optional`  
@@ -29,6 +28,8 @@
   - _[(bg) Курсов проект - шаблон](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Course%20project%20basic/How%20to%20create%20title%20page%20of%20Course%20project.pdf)_
 ***
 ### Craftsman Menu
+* _ Sign in to Visual Studio Community_
+  - _[(en)](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Create%20Visual%20Studio%20Account.pdf)_ 
 * _[Create GitHub account and repository](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Configure%20GitHub/Create%20a%20GitHub%20account%20and%20repo.pdf)_
 * _Create branch and pull-request_
   - _[(bg)](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Configure%20GitHub/Create%20branch%20and%20pull-request.pdf)_
