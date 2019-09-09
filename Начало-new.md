@@ -5,11 +5,11 @@
 _[[English Wiki|Home new]]_
 
 ***
-![image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-with-CSharp/bgteam/Useful%20things/images/course-overview.png)
+[image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-with-CSharp/bgteam/Useful%20things/images/course-overview.png)
 
 - Официална анотация на курса от ФАКУЛТЕТ ПО МАТЕМАТИКА И ИНФОРМАТИКА -> [тук!](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/UvodProgram-UchPro2013_RO.pdf)
 ***
-
+## Цели
 ### 1-ва седмица
 
 **Среда за програмиране.**
