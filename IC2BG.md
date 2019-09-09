@@ -1,3 +1,10 @@
+```
+function test() {
+  console.log("notice the blank line before this function?");
+}
+```
+
+
 Обратно към [[Начало|Начало new]]
 ***
 ### Днес ще научим за бройните системи, как се пишат условни оператори и множествени оператори за избор.
@@ -16,8 +23,8 @@
 ### Пример: `if-else` конструкция
 _Създайте програма, която сравнява две числа._
 
-        `static void Main(string[] args)
-            {
+           static void Main(string[] args)
+           {
                int first = 3;
                int second = 5;
 
@@ -29,7 +36,7 @@ _Създайте програма, която сравнява две числ�
                {
                   Console.WriteLine("{0} is bigger than {1}", second, first);
                }
-            }`
+            }
 
 ![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/fistExWeek2.png)
   ### Пример: `if-else-if-else` конструкция.
