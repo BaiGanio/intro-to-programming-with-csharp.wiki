@@ -27,7 +27,7 @@
 * _"[[Intro to programming with C#|http://www.introprogramming.info/intro-csharp-book/read-online/]]"_ - Svetlin Nakov.
 ***
 ### Craftsman Menu
-* _Sign in to Visual Studio Community_
+* _Sign in to Visual Studio_
   - _[(en)](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Create%20Visual%20Studio%20Account.pdf)_ 
 * _[Create GitHub account and repository](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Useful%20things/Configure%20GitHub/Create%20a%20GitHub%20account%20and%20repo.pdf)_
 * _Create branch and pull-request_
