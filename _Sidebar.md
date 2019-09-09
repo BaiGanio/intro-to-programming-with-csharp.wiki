@@ -1,5 +1,5 @@
-### Official website:
-### _[[https://baiganio.azurewebsites.net|https://baiganio.azurewebsites.net/]]_
+### Official annotations:
+  - _[(bg)](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/UvodProgram-UchPro2013_RO.pdf)_
 ***
 ### Should have:
 * _[Visual Studio Community 2019](https://visualstudio.microsoft.com/downloads/)_ `required`  
