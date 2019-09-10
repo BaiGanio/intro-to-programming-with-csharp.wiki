@@ -16,14 +16,13 @@
 ![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/NewNumber.png)
 
 ***
-### _Втора задача: `Speed Calculation`_
+### _Втора задача: `What Is The Number`_
 
-* Напишете програма, която изчислява: Ивет Лалова или Юсеин Болт  за колко време ще изтичат дадена дестинация.
-    - Направете проучване за колко време минават 100 метра най-бързата българка и най-бързия човек в света.
+* Напишете програма, която генерира автоматично число от [0-20] и го изписва с думи.
 
 **Моят резултат:**
 
-![image](https://github.com/BaiGanio/pu-intro-with-csharp/blob/bgteam/Useful%20things/images/SpeedCalculation.png)
+![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/WhatIsTheNumber.png)
 ***
 ### _Трета задача: `Bonus Points`_
 
@@ -71,6 +70,13 @@ _Ако не удволетворяват тези правила, програ�
 ![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/TypeOfTriangleSecond.png)
 ***
 [[Спаси ми кожата|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/%D0%A1%D0%BF%D0%B0%D1%81%D0%B8-%D0%BC%D0%B8-%D0%BA%D0%BE%D0%B6%D0%B0%D1%82%D0%B0]] - можеш да избереш две задачи от [57,60,61], които ще заместят само една от домашното!
+***
+### Notice
+  * TheNewNumber
+  * WhatIsTheNumber
+  * BonusPoints
+  * TypeOfTriangle
+
 ***
 
 * Използвайте [YouTube плейлистата](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH) на курса за повече помощ и разяснения.
