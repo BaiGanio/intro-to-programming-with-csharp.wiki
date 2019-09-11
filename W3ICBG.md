@@ -205,7 +205,23 @@ true се изпълнява тялото на цикъла, а при false т�
 
 _Като следващ пример ще напишем програма, която повдига числото n на степен m, като за целта ще използваме for-цикъл:_
 
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/forZadacha1.png)
+```
+
+static void Main(string[] args)
+{
+   Console.Write("n = ");
+   int n = int.Parse(Console.ReadLine());
+   Console.Write("m = ");
+   int m = int.Parse(Console.ReadLine());
+   decimal result = 1;
+   for (int i = 0; i < m; i++) //инициализация; условие; обновяване на променливата
+   {
+      result *= n;  // тяло на цикъла 
+   }
+   Console.WriteLine("n^m = " + result);
+}
+
+```
 
 Първоначално инициализираме резултата (result = 1).
 Цикълът започваме със задаване на начална стойност за променливата-брояч (int i = 0).
@@ -226,7 +242,22 @@ _Условие: Създайте приложение, което отпеча�
 
 Следователно като резултат при стойност на n = 10 получаваме : 
 
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/forZadacha2Result.png)
+```
+static void Main(string[] args)
+{
+   {
+       Console.WriteLine("Enter number n that is greater than 1: ");
+       int n = Convert.ToInt32(Console.ReadLine());
+
+       for (int i = n; i >= 1; i--) // започваме инициализацията от n и вървим в низходящ ред
+       {
+          Console.WriteLine(i);
+       }
+       Console.ReadKey();
+   }
+}
+
+```
 
 **Трябва да използваме for цикъл, когато знаем колко повторения ще имаме. Това означава, ако повторим всички елементи вътре в колекция или имаме крайна точка за итерации.**
 
@@ -296,7 +327,21 @@ _Условие: По дадено число n да отпечатаме на �
 1 2 3 . . . n
 
 
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/nestedForZadacha1.png)
+```
+static void Main(string[] args)
+{
+   int n = int.Parse(Console.ReadLine());
+   for (int row = 1; row <= n; row++) //външен цикъл, обхождащ редовете
+   {
+       for (int col = 1; col <= row; col++) // вътрешен(вложен) цикъл, обхождащ колоните 
+       {
+           Console.Write(col + " ");
+       }
+       Console.WriteLine();
+   }
+}
+
+```
 
 Решаваме задачата с два for-цикъла. Външният цикъл ще обхожда редовете,
 а вътрешният – колоните. Когато сме на първия ред, трябва да отпечатаме "1" (1 елемент, 1 итерация на вътрешния цикъл).
@@ -328,7 +373,21 @@ break може да стане **само от неговото тяло**, ко
 
 **Примерна задача 9:**
 
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/breakZadacha1.png)
+```
+static void Main(string[] args)
+{
+   for (int i = 0; i <= 10; i++)
+   {
+       if (i == 8) 
+       {
+          break; // проверяваме ако променливата i = 8 , прекратяваме цикъла с break и излизаме от него
+       }
+       Console.WriteLine("value is: " + i);
+    }
+    Console.ReadLine();
+}
+
+```
 
 _Изразът Break прекъсва цикъла в текущата точка или можем да кажем, че прекратява условието на цикъл._
 На примера можете да видите, как се показват числата от 0 до 7 , докато не стигнем условието на if-конструкцията при i = 8,  когато състоянието на декларацията за прекъсване принуждава да се прекрати цикъла,
@@ -342,7 +401,21 @@ _Изразът Break прекъсва цикъла в текущата точк
 
 **Примерна задача 10:**
 
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/continueZadacha1.png)
+```
+static void Main(string[] args)
+{
+   for (int i = 0; i <= 10; i++)
+   {
+      if (i == 5)
+      {
+         continue; // тук при проверката ако i = 5 прескачаме отпечатването и продължаваме на следващата итерация 
+      }
+      Console.WriteLine("value is: " + i);
+   }
+   Console.ReadLine();
+}
+
+```
 
 Сега можете да видите изхода. Условието продължава да протича в зависимост от функционирането на оператора.
 **Тук само пропускаме итерацията, удовлетворяваща частта с if-конструкцията, като продължаваме цикъла от следващата по ред итерация.**
