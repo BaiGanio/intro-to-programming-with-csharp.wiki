@@ -408,7 +408,7 @@ static void Main(string[] args)
 ***
 ### Имате 3 задачи с повишаваща се трудност.
 
-[Homework 3](https://github.com/BaiGanio/pu-intro-with-csharp/wiki/Homeworks2017#homework-3)
+[Past Homework from 2018](https://github.com/BaiGanio/pu-intro-with-csharp/wiki/Homeworks2017#homework-3)
 ***
 * Може да изтеглите задачата от View Raw или Download бутона след като влезнете в някой от линковете долу. 
 ***
