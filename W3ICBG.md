@@ -45,7 +45,23 @@ while цикълa може и да не се изпълни нито веднъ�
 
 _Условие : Намерете сумата на числата от 1 до 10:_
 
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/whileZadacha1.png)
+```
+        static void Main(string[] args)
+        {
+            int sum,x; // декларация на променлива;
+            x = 1; // инициализация на променлива(присвояване на стойност);
+            sum = 0;
+
+            while (x <= 10) // условие за край;
+            {
+                sum = sum + x; // тяло на цикъла;
+                x++; // инкрементиране(обновяване) на променливата с 1;
+            }
+            Console.WriteLine("The sum of the numbers bewtween 1 and 10 is " + sum); //отпечатване на сумата
+        }
+
+
+```
 
 
  **Примерна задача 2:**
