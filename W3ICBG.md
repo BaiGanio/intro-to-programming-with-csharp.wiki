@@ -248,9 +248,24 @@ foreach (variable in collection)
 **Примерна задача 7:**
 _Ето един пример, който показва как можем да използваме foreach:_
 
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/foreachZadacha1.png)
+```
+static void Main(string[] args)
+{
+   Console.WriteLine("Print array:");
+   //задаваме променливата string , която всъщност се явява масив от символи(char)
+   string name = "Veselina";
 
-В примера се създава масив от числа и след това те се обхождат с foreach цикъл и се отпечатват на конзолата.
+   // foreach цикъла ще се върти 
+   // до достигане на последния елемент в масива
+   foreach (char items in name)
+   {
+      Console.WriteLine(items);
+   }
+}
+
+```
+
+В примера се задаваме променлива от тип string, която се състои от масив от елементи с тип char, след това те се обхождат с foreach цикъл и се отпечатват на конзолата.
 
 
 ### Вложени цикли
