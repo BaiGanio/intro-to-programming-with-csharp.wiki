@@ -127,6 +127,8 @@ _[[Задачи за работа в клас!|https://github.com/BaiGanio/pu-in
 
 _[[Домашна работа!|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/W2HBG]] - kраен срок: 14-Октомври-18 23:59 часа. Неактивен!!!_
 ***
+_[[Задачи за домашна рабта от 2018г.|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/Homeworks2017#homework-2]]_
+***
 ### Задачите за работа в клас
 ***
 * Може да видите условието на задачата, след като влезнете в някой от линковете долу.
