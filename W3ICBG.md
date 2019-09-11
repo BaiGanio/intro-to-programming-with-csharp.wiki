@@ -238,10 +238,6 @@ n^m = 1024`
 **Примерна задача 6:**
 _Условие: Създайте приложение, което отпечатва всички цели числа от n до 1:_
 
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/forZadacha2.png)
-
-Следователно като резултат при стойност на n = 10 получаваме : 
-
 ```
 static void Main(string[] args)
 {
