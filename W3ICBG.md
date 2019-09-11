@@ -334,7 +334,7 @@ _Изразът Break прекъсва цикъла в текущата точк
 
 
 **Трета седмица**
-* Задачи за работа в клас кликни [[тук!|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/W3ICExBG ]]
+* [[Задачи за работа в клас!|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/W3ICExBG ]]
 * [[Домашна работа!!!|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/W3HBG]] - kраен срок: 22-Октомври-18 23:59 часа. Неактивен!!!
 * [[Спаси ми кожата|Спаси ми кожата]] - две задачи по избор от [61, 107, 115] заменят една задача от домашното за съответната седмица.
 ***
