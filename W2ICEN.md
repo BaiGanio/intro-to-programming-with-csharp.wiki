@@ -128,7 +128,7 @@ class Program
 ***
 _[[In class exercises!|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/W2ICExBG]]_
 
-_[[Homework!|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/W2HBG]] - deadline: 14-October-18 23:59 hour. Неактивен!!!_
+_[[Homework!|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/W2HBG]] - deadline: 14-October-18 23:59 hour._
 ***
 _[[Past Homework from 2018 year|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/Homeworks2017#homework-2]]_
 
