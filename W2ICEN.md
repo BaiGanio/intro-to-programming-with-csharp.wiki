@@ -97,12 +97,13 @@ static void Main(string[] args)
 ```
 ### Result: `The first number is greater.`
 ***
-* Switch-Case Statements
-   - When we need more than one or two conditions to execute some expression, using multiple branching could be an advantage. To use multiple branching in `C#`, we need to use `switch` and `case` keywords.
+###  Switch-Case Statements
+* When we need more than one or two conditions to execute some expression, using multiple branching could be an advantage. To use multiple branching in `C#`, we need to use `switch` and `case` keywords.
 * The `break` operator is required!
-
+***
 **Example: `switch-case` construction.**
-_Write a program that shows what kind of person you are, compared to the season you were born_
+
+_Write a program that shows what kind of person you are, compared to the season you were born._
 ```
 class Program
 {
@@ -127,7 +128,7 @@ class Program
 ***
 _[[In class exercises!|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/W2ICExBG]]_
 
-_[[Homework!|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/W2HBG]] - kраен срок: 14-Октомври-18 23:59 часа. Неактивен!!!_
+_[[Homework!|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/W2HBG]] - deadline: 14-October-18 23:59 hour. Неактивен!!!_
 ***
 _[[Past Homework from 2018 year|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/Homeworks2017#homework-2]]_
 
