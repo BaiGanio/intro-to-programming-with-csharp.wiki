@@ -17,6 +17,8 @@ Each task should have its own console app (.Net Core). The names of the apps **M
   - The second number should be 5 digits.You have to take 4th digit.
   - **The new number must be of two characters you have entered. The first sign should be first.**
 
+**Attention:** Remember that in programming the count starts from the number 0!
+
 **My result:**
  
 ![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/NewNumber.png)
