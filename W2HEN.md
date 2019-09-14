@@ -77,7 +77,7 @@ _If these rules are not met, the program should print "Error"._
 
 ![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/TypeOfTriangleSecond.png)
 ***
-[[Save my skin!|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/%D0%A1%D0%BF%D0%B0%D1%81%D0%B8-%D0%BC%D0%B8-%D0%BA%D0%BE%D0%B6%D0%B0%D1%82%D0%B0]] - you can choose two tasks from [57,60,61] that will replace only one of your homework!
+[[Save my skin!|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/Save-my-skin]] - you can choose two tasks from [57,60,61] that will replace only one of your homework!
 ***
 * Use the [YouTube playlist](https://www.youtube.com/playlist?list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH) of the course for more information and help.
 * Use the email below to contact us.
