@@ -8,7 +8,6 @@
 * _[Visual Studio](https://visualstudio.microsoft.com/downloads/)_ `required`  
 * _[Git](https://git-scm.com/)_ for Windows `required`
 * _[GitHub](https://github.com/join?source=header-home)_ account `required`
-* _[Visual Studio Code](https://visualstudio.microsoft.com/downloads/)_ `optional`  
 ***
 ### Requirements:
 * _Naming conventions_
