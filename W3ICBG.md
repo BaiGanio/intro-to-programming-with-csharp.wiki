@@ -412,7 +412,7 @@ static void Main(string[] args)
 * [[Задачи за работа в клас!|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/W3ICExBG ]]
 * [[Домашна работа!!!|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/W3HBG]] - kраен срок: 22-Октомври-19 23:59 часа. Неактивен!!!
 ***
-[Past Homework from 2018](https://github.com/BaiGanio/pu-intro-with-csharp/wiki/Homeworks2017#homework-3)
+[Задачи за домашна работа от 2018](https://github.com/BaiGanio/pu-intro-with-csharp/wiki/Homeworks2017#homework-3)
 ***
 * Може да изтеглите задачата от View Raw или Download бутона след като влезнете в някой от линковете долу. 
 ***
