@@ -58,17 +58,13 @@
 ### _Четвърта задача: `Strong number`_
 
 * Напишете програма, която намира дали дадено число, въведено от конзолата, е силно или не:
-  - При силното число 
-
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/exampleInClass.png)
-
- * Зa целта е нужно да използвате вложен цикъл, като пример може да гледате _Примерна задача 5 _ 
- 
-**Внимание:** Помислете от къде до къде ще въртите външния цикъл и какъв ще бъде обхвата на вътрешния цикъл !
+  - При силното число общата сума от факториелите на всяка една цифра дава същото число - за пример ще дадем числото 145:
+**!1 + !4 + !5 = 1 + 24 + 120 = 145;**
+  - Като условие за край можем да дадем докато частното не стане 0
 
 **Моят резултат:**
 
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/inClass4.png)
+![image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/bgteam/Useful%20things/images/hw4.png)
 
 *** 
 - [[BusTicketLuckyNumbers|https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Past%20Homeworks/Tasks/Week%203/BusTicketLuckyNumbers.pdf]]
