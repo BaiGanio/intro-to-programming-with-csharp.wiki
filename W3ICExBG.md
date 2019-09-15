@@ -8,9 +8,9 @@
 Всяка задача трябва да бъде в отделна конзолна апликация (.Net Core). Имената на апликациите **ТРЯБВА ДА БЪДАТ** следните:
 
   * PositiveNumbers
-  * ProductOfNumbers
   * Factorial
-  * TypeOfTriangle
+  * ManipulationOf4Numbers
+  * PrintMatrix
 
 ***
 ### _Първа задача: `Positive numbers`_
@@ -56,6 +56,18 @@ _**Формула - n!=(n-1)!·n** , Например 5! = 5 * 4 * 3 * 2 * 1 = 1
 ***
 
 ### _Четвърта задача: `Print matrix`_
+
+* Напишете програма, която чете от конзолата положително цяло число n и отпечатва матрица с числа като на фигурата по-долу:
+
+![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/exampleInClass.png)
+
+ * Зa целта е нужно да използвате вложен цикъл, като пример може да гледате _Примерна задача 5 _ 
+ 
+**Внимание:** Помислете от къде до къде ще въртите външния цикъл и какъв ще бъде обхвата на вътрешния цикъл !
+
+**Моят резултат:**
+
+![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/inClass4.png)
 
 *** 
 
