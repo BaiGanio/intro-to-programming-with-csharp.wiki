@@ -24,7 +24,7 @@
 
 **Моят резултат:**
 
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/hw2.png)
+![image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/bgteam/Useful%20things/images/hw2.png)
 
 ***
 ### _Втора задача: `Login`_
