@@ -1,7 +1,7 @@
 Back to [[Home|Home]]
 ***
 ###  In class exercises
-_[[(bg) version|W2ICExBG]]_
+_[[(bg) version|Седмица2 Упражнения]]_
 
 ***
 ### **_First task: `Sign In Program`_**
