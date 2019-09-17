@@ -1,7 +1,7 @@
 Back to [[Home|Home]]
 ***
 ### Homework
-_[[(bg) version|W2HBG]]_
+_[[(bg) version|Седмица2 Домашна работа]]_
 
 ***
 ### **Notes:**
