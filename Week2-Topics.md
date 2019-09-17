@@ -2,7 +2,7 @@ Back to [[Home|Home]]
 ***
 ### Thematic content - numeral systems, condition statements and multiple choice operators.
 
-_[[(bg) version|W2ICBG]]_
+_[[(bg) version|Седмица2 Тема]]_
 ***
 ###  Numeral Systems
 * Numeral systems are ways of representing numbers from a finite set of graphic digits - numbers. The symbols that you can represent to the numbers in a numeral system can be interpreted as its alphabet. In addition, every numeral system has a basis. The base is a number equal to the number of different digits. The digits are used by the system to record the numbers in it.
@@ -126,9 +126,9 @@ class Program
   ![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/lastExampleWeek2.png)
 
 ***
-_[[In class exercises!|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/W2ICExEN]]_
+_[[In class exercises!|https://github.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/wiki/Week2-In-Class-Exercises]]_
 
-_[[Homework!|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/W2HEN]] - deadline: 14-October-18 23:59 hour._
+_[[Homework!|https://github.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/wiki/Week2-Homework]] - deadline: 14-October-19 23:59 hour._
 ***
 _[[Past Homework from 2018 year|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/Homeworks2017#homework-2]]_
 
