@@ -9,13 +9,13 @@ _[[(bg) version|Седмица2 Тема]]_
 
 _For example, the Arabic numeral system is decimal because it has 10 digits_
 
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/arabicCountingSystem.jpg)
+![image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/bgteam/Useful%20things/images/Week2/arabicCountingSystem.jpg)
 
 * Types of numeral systems
    - _Positional numeral systems_ - the location of the digits matters for the value of a number. This means that the value of the digit in the number is undefined and depends on the position of the digit in a number. _`For example: in the number 351, the number 1 has the value one and in the number 1024 it has the value a thousand.`_
    - _Non-positional numeral systems_ - the value of each digit is constant.It does not depend on its place in the number. _`An example of such numeral systems is Roman, Greek and others.`_
 
- ![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/roman.png)
+ ![image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/bgteam/Useful%20things/images/Week2/roman.png)
 ***
 ### Basic Condition Statements
   * If we want to execute some expression but only if some condition is met, then we need to use conditional statements. To create such a statement we need to use `if` and `else` keywords.
@@ -123,7 +123,7 @@ class Program
   }
 }
 ```
-  ![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/lastExampleWeek2.png)
+  ![image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/bgteam/Useful%20things/images/Week2/lastExampleWeek2.png)
 
 ***
 _[[In class exercises!|https://github.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/wiki/Week2-In-Class-Exercises]]_
