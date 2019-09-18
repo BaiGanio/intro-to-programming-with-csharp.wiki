@@ -21,7 +21,7 @@
 
 **Моят резултат:**
 
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/inClass1.png)
+![image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/bgteam/Useful%20things/images/Week3/inClass1.png)
 
 ***
 ### _Втора задача: `Factorial`_
@@ -37,7 +37,7 @@ _**Формула - n!=(n-1)!·n** , Например 5! = 5 * 4 * 3 * 2 * 1 = 1
 
 **Моят резултат:**
 
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/inClass3.png)
+![image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/bgteam/Useful%20things/images/Week3/inClass3.png)
 
 ***
 
@@ -51,7 +51,7 @@ _**Формула - n!=(n-1)!·n** , Например 5! = 5 * 4 * 3 * 2 * 1 = 1
 
 **Моят резултат:**
 
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/inClass2.png)
+![image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/bgteam/Useful%20things/images/Week3/inClass2.png)
 
 ***
 
@@ -59,7 +59,7 @@ _**Формула - n!=(n-1)!·n** , Например 5! = 5 * 4 * 3 * 2 * 1 = 1
 
 * Напишете програма, която чете от конзолата положително цяло число n и отпечатва матрица с числа като на фигурата по-долу:
 
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/exampleInClass.png)
+![image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/bgteam/Useful%20things/images/Week3/exampleInClass.png)
 
  * Зa целта е нужно да използвате вложен цикъл, като пример може да гледате _Примерна задача 5 _ 
  
@@ -67,7 +67,7 @@ _**Формула - n!=(n-1)!·n** , Например 5! = 5 * 4 * 3 * 2 * 1 = 1
 
 **Моят резултат:**
 
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/inClass4.png)
+![image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/bgteam/Useful%20things/images/Week3/inClass4.png)
 
 *** 
 
