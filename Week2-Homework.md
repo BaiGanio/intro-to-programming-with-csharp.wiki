@@ -23,14 +23,14 @@ Each task should have its own console app (.Net Core). The names of the apps **M
 
 **My result:**
  
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/NewNumber.png)
+![image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/bgteam/Useful%20things/images/Week2/NewNumber.png)
 ***
 ### **_Second task: `What Is The Number`_**
 * Write a program that generates an automatic number of [0-20] and spells it out in words.
 
 **My result:**
  
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/WhatIsTheNumber.png)
+![image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/bgteam/Useful%20things/images/Week2/WhatIsTheNumber.png)
 ***
 ### **_Third task: `Bonus Points`_** 
 * Write a program that applies bonus points to given points in the interval [1..9] by applying the following rules:
@@ -43,7 +43,7 @@ _You have to show the initial points, bonus points and total points._
 
 **My result:**
  
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/BonusPoints.png)
+![image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/bgteam/Useful%20things/images/Week2/BonusPoints.png)
 ***
 ### **_Fourth task: `Type of Triangle`_**
 * Write a program that shows what the triangle is and its perimeter.
@@ -71,11 +71,11 @@ _If these rules are not met, the program should print "Error"._
 
 **My result:**
  
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/TypeOfTriangleThird.png)
+![image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/bgteam/Useful%20things/images/Week2/TypeOfTriangleThird.png)
 
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/TypeOfTriangle.png)
+![image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/bgteam/Useful%20things/images/Week2/TypeOfTriangle.png)
 
-![image](https://raw.githubusercontent.com/BaiGanio/pu-intro-with-csharp/bgteam/Useful%20things/images/TypeOfTriangleSecond.png)
+![image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/bgteam/Useful%20things/images/Week2/TypeOfTriangleSecond.png)
 ***
 [[Save my skin!|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/Save-my-skin]] - you can choose two tasks from [57,60,61] that will replace only one of your homework!
 ***
