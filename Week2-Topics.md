@@ -10,10 +10,24 @@ _[[(bg) version|Седмица2 Тема]]_
 _For example, the Arabic numeral system is decimal because it has 10 digits_
 
 ![image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/bgteam/Useful%20things/images/Week2/arabicCountingSystem.jpg)
+***
 
-* Types of numeral systems
-   - _Positional numeral systems_ - the location of the digits matters for the value of a number. This means that the value of the digit in the number is undefined and depends on the position of the digit in a number. _`For example: in the number 351, the number 1 has the value one and in the number 1024 it has the value a thousand.`_
-   - _Non-positional numeral systems_ - the value of each digit is constant.It does not depend on its place in the number. _`An example of such numeral systems is Roman, Greek and others.`_
+###  Types of numeral systems
+ - _Positional numeral systems_ - the location of the digits matters for the value of a number. This means that the value of the digit in the number is undefined and depends on the position of the digit in a number. _`For example: in the number 351, the number 1 has the value one and in the number 1024 it has the value a thousand.`_
+
+**Example: conversion from decimal to binary numeral system**
+
+```
+static void Main(string[] args)
+ {
+    int value = 35;
+    string binary = Convert.ToString(value, 2);
+    Console.WriteLine("Binary of the number : " + binary);
+ }
+```
+_Result: `Binary of the number: 100011`_
+
+ - _Non-positional numeral systems_ - the value of each digit is constant.It does not depend on its place in the number. _`An example of such numeral systems is Roman, Greek and others.`_
 
  ![image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/bgteam/Useful%20things/images/Week2/roman.png)
 ***
