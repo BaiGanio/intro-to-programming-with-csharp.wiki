@@ -63,7 +63,7 @@ _**Formula - n!=(n-1)!·n** , For example 5! = 5 * 4 * 3 * 2 * 1 = 120_
 
 ![image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/bgteam/Useful%20things/images/Week3/exampleInClass.png)
 
- * You have to use a nested for loop, as you can look at _Example 5 _ 
+ * You have to use a nested for loop, as you can look at _Example 5_ 
  
 **Warning:** Think of that from where to where you will rotate the outer loop and what the scope of the inner loop will be!
 
