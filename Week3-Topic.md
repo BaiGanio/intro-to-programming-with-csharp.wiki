@@ -360,7 +360,7 @@ You can now see the output. The condition continues to flow depending on the ope
 ***
 
 * [[In class exercises!|https://github.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/wiki/Week3-In-Class-Exercises ]]
-* [[Homework!|https://github.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/wiki/%D0%A1%D0%B5%D0%B4%D0%BC%D0%B8%D1%86%D0%B03-%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0]] - deadline: 22-October-19 23:59 hour. Неактивен!!!
+* [[Homework!|https://github.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/wiki/Week3-Homework]] - deadline: 22-October-19 23:59 hour. Неактивен!!!
 ***
 [Past Homework from 2018 year](https://github.com/BaiGanio/pu-intro-with-csharp/wiki/Homeworks2017#homework-3)
 ***
