@@ -66,7 +66,7 @@ to devide from the number you are at each devision
 ![image](https://raw.githubusercontent.com/BaiGanio/PU-Intro-To-Programing-With-CSharp/bgteam/Useful%20things/images/Week3/hw4.png)
 
 ***
-* [[Save my skin|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/Save-my-skin]] - you can choose two tasks from  [76, 104, 116], that will replace only one of your homework!
+* [[Save my skin|https://github.com/BaiGanio/pu-intro-with-csharp/wiki/Save-my-skin]] - you can choose two tasks from  [76, 93, 116], that will replace only one of your homework!
 
 ***
 
