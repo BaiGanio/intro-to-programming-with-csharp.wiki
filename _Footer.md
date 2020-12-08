@@ -1,7 +1,7 @@
 **_(BG) Team_** <br/>
 _seeing innovations_
 ***
-_How to get in touch? Email us anytime @ `exceptionhelper@gmail.com`_ 
+How to get in touch? Email us anytime @ `exceptionhelper@gmail.com` 
   - _Feel free to mail any of our team members for help._
   - _We'll try our best to respond @ 24 hours period._
  
