@@ -1,8 +1,8 @@
 [[Home|Home]]
 
-**During the trimester 40% of the final score is formed as follows:**
+**During the course 40% of the final score is formed as follows:**
 * 20% from exams (week 5 and week 10)
-* 20% from homeworks. 
+* 20% from home works. 
 
 **The rest 60% of the final score is calculated as follows:**
 * grade for the trimester = (`CE` * 0.2) + (`SW` * 0.2) + (`RE` * 0.6)
@@ -17,11 +17,11 @@ For example:
 * CE = 5.00 * 0.2 = 1.0
 ***
 
-2. `SW` - standalone work (participation in class, handing in homeworks, presence in class, doing a presentation, etc.)
+2. `SW` - standalone work (participation in class, handing in home works, presence in class, doing a presentation, etc.)
 
 For example:
 * 5 presences in class * 5 points = 25 points (max 40 = 8 * 5)
-* 4 handed in homeworks * 5 points = 20 points (max 40 = 8 * 5)
+* 4 handed in home works * 5 points = 20 points (max 40 = 8 * 5)
 * 1 done presentation on topic of choice * 20 points = 20 points (max 20 = 1 * 20)
 * total = 65
 * SW = (65 / 20) * 0.2 = 0.65
