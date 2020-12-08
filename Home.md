@@ -1,4 +1,4 @@
-Hello in the `Wiki` of the `Introduction to Programming with C#` course, which is part of the regular program of the `Department of Software Technologies and Design` at the `Faculty of Mathematics and Computer Science` of the `Plovdiv University 'Paisii Hilendarski'`.
+Hello in the `Wiki` of the `Introduction to Programming with C#` series.
 
    - `wiki` - a website or database developed jointly by a community of users, allowing each user to add and edit content.
 
@@ -10,7 +10,7 @@ _[[(bg) wiki|Начало]]_
 * Video on `How to create solution in Visual Studio 2017 Community` - _[here](https://www.youtube.com/watch?v=OwxzT8V1vhA&index=1&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_!
 * Video on `How to extract information from Internet while programming` - _[here](https://www.youtube.com/watch?v=7uGMC7iJwtg)_!
 * Video on `How to create repository in GitHub` - _[here](https://www.youtube.com/watch?v=89ZB53bm9JQ&index=9&list=PLdP54xfmltAkGNkMyeQwsV8arWWaEXkXH)_!
-* Video on `How to set up a webhook in a GitHub repository`
+* Video on `How to set up a web hook in a GitHub repository`
   - part 1 _[here](https://www.youtube.com/watch?v=OkdY2fzV9A0&t=1s)_ 
   - part 2 _[here](https://www.youtube.com/watch?v=sckJqRN88cg)_!
 * `.pdf` on how to create `GitHub` account and repository - _[here](https://github.com/BaiGanio/PU-Intro-with-CSharp/blob/bgteam/Configure%20GitHub/Create%20a%20GitHub%20account%20and%20repo.pdf)_!
