@@ -3,5 +3,5 @@ _seeing innovations_
 ***
 How to get in touch? 
   - _Email us anytime @ `exceptionhelper@gmail.com`_
-  - _We'll try our best to respond within 24 hours_
+  - _We'll try our best to respond within 72 hours_
  
